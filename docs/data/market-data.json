@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:56:22+03:00",
+  "generatedAt": "2026-12-08T09:45:15+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -31,10 +31,10 @@
     "value": 2272.61,
     "dayChange": 0.21,
     "stance": "боковик",
-    "horizon": "краткосрочно",
+    "horizon": "не только сессия",
     "longVerdict": "точечно",
-    "why": "Медиана вселенной -0.1% при индексе +0.2%. Ключевая ставка 14.0% по-прежнему давит на оценку акций.",
-    "outlook": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX.",
+    "why": "Медиана вселенной -0.1% при индексе +0.2%. В ленте есть тяжелый негатив (Акции «Газпрома» лидируют в росте утром на надеждах на санкционные послабления ЕС против России). Ключевая ставка 14.0% по-прежнему давит на оценку акций.",
+    "outlook": "Это уже не чистый внутридневной шум: негатив или глубокая просадка могут держаться дольше одной сессии. Долгосрочный тренд по одному дню не переписываем.",
     "longAdvice": "Рынок без явного дневного тренда. Длинные — только в отдельных бумагах, не в индексе целиком: X5, SBER, HEAD.",
     "longTickers": [
       {
@@ -66,28 +66,28 @@
     "avoid": [
       "ставки на широкий тренд дня"
     ],
-    "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
+    "note": "Это уже не чистый внутридневной шум: негатив или глубокая просадка могут держаться дольше одной сессии. Долгосрочный тренд по одному дню не переписываем."
   },
   "marketPulse": {
     "catalyst": {
-      "ticker": "VTBR",
-      "name": "ВТБ",
-      "action": "BUY",
-      "eventType": "dividend",
-      "title": "Акционеры «ИНАРКТИКА» и «РУСАЛа» проголосуют по дивидендам, ВТБ начнет допэмиссию – основные события 4 декабря",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 1.6,
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "action": "SELL",
+      "eventType": "sanctions",
+      "title": "Акции «Газпрома» лидируют в росте утром на надеждах на санкционные послабления ЕС против России",
+      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
+      "expectedImpactPct": -1.7,
       "marketReactionPct": 0.0,
-      "gapPct": 1.6,
+      "gapPct": -1.7,
       "reaction": "confirmed",
-      "horizon": "1–5 дней",
-      "confidence": 73,
+      "horizon": "1–10 дней",
+      "confidence": 74,
       "sourceQuality": 0.5,
       "official": false,
-      "strength": 4.4,
+      "strength": 4.5,
       "source": {
         "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/aktsionery-inarktika-i-rusala-progolosuyut-po-dividendam-vtb-nachnet-dopemissiyu-osnovnye-sobytiya-4-dekabrya-20261204-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        "url": "https://www.finam.ru/publications/item/aktsii-gazproma-lidiruyut-v-roste-utrom-na-nadezhdakh-na-sanktsionnye-poslableniya-es-protiv-rossii-20261207-0818/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       }
     },
     "mover": {
@@ -108,13 +108,18 @@
   "sinceLastUpdate": {
     "newSignals": [
       {
-        "ticker": "VTBR",
-        "title": "Акционеры «ИНАРКТИКА» и «РУСАЛа» проголосуют по дивидендам, ВТБ начнет допэмиссию – основные события 4 декабря",
-        "action": "BUY"
+        "ticker": "GAZP",
+        "title": "Акции «Газпрома» лидируют в росте утром на надеждах на санкционные послабления ЕС против России",
+        "action": "SELL"
       },
       {
         "ticker": "PHOR",
-        "title": "❗️🇷🇺#PHOR #дивиденд акционеры ФОСАГРО одобрили дивиденды 9м 2026г 309 РУБ/АКЦ отсечка - 13 декабря ————————————- ранее ФосАгро вынесла на собрание акционеров 4 варианта решений по дивидендам: 309 руб, 231 руб, 156 руб ил…",
+        "title": "Акционеры \"ФосАгро\" одобрили дивиденды за 9 месяцев в размере 309 рублей",
+        "action": "BUY"
+      },
+      {
+        "ticker": "LKOH",
+        "title": "Рынок пытается закрепиться в плюсе",
         "action": "BUY"
       }
     ],
@@ -139,18 +144,26 @@
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
     },
     {
-      "title": "Акционеры «ИНАРКТИКА» и «РУСАЛа» проголосуют по дивидендам, ВТБ начнет допэмиссию – основные события 4 декабря",
+      "title": "Акции «Газпрома» лидируют в росте утром на надеждах на санкционные послабления ЕС против России",
+      "positive": [],
+      "negative": [
+        "GAZP"
+      ],
+      "note": "Цепочка: новость → эмитент → сектор."
+    },
+    {
+      "title": "Акционеры \"ФосАгро\" одобрили дивиденды за 9 месяцев в размере 309 рублей",
       "positive": [
-        "VTBR"
+        "PHOR",
+        "PLZL"
       ],
       "negative": [],
       "note": "Цепочка: новость → эмитент → сектор."
     },
     {
-      "title": "❗️🇷🇺#PHOR #дивиденд акционеры ФОСАГРО одобрили дивиденды 9м 2026г 309 РУБ/АКЦ отсечка - 13 декабря ————————————- ранее ФосАгро вынесла на собрание акционеров 4 варианта решений по дивидендам: 309 руб, 231 руб, 156 руб ил…",
+      "title": "Рынок пытается закрепиться в плюсе",
       "positive": [
-        "PHOR",
-        "PLZL"
+        "LKOH"
       ],
       "negative": [],
       "note": "Цепочка: новость → эмитент → сектор."
@@ -158,24 +171,24 @@
   ],
   "catalysts": [
     {
-      "ticker": "VTBR",
-      "name": "ВТБ",
-      "action": "BUY",
-      "eventType": "dividend",
-      "title": "Акционеры «ИНАРКТИКА» и «РУСАЛа» проголосуют по дивидендам, ВТБ начнет допэмиссию – основные события 4 декабря",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 1.6,
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "action": "SELL",
+      "eventType": "sanctions",
+      "title": "Акции «Газпрома» лидируют в росте утром на надеждах на санкционные послабления ЕС против России",
+      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
+      "expectedImpactPct": -1.7,
       "marketReactionPct": 0.0,
-      "gapPct": 1.6,
+      "gapPct": -1.7,
       "reaction": "confirmed",
-      "horizon": "1–5 дней",
-      "confidence": 73,
+      "horizon": "1–10 дней",
+      "confidence": 74,
       "sourceQuality": 0.5,
       "official": false,
-      "strength": 4.4,
+      "strength": 4.5,
       "source": {
         "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/aktsionery-inarktika-i-rusala-progolosuyut-po-dividendam-vtb-nachnet-dopemissiyu-osnovnye-sobytiya-4-dekabrya-20261204-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        "url": "https://www.finam.ru/publications/item/aktsii-gazproma-lidiruyut-v-roste-utrom-na-nadezhdakh-na-sanktsionnye-poslableniya-es-protiv-rossii-20261207-0818/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       }
     },
     {
@@ -183,20 +196,41 @@
       "name": "ФосАгро",
       "action": "BUY",
       "eventType": "dividend",
-      "title": "❗️🇷🇺#PHOR #дивиденд акционеры ФОСАГРО одобрили дивиденды 9м 2026г 309 РУБ/АКЦ отсечка - 13 декабря ————————————- ранее ФосАгро вынесла на собрание акционеров 4 варианта решений по дивидендам: 309 руб, 231 руб, 156 руб ил…",
+      "title": "Акционеры \"ФосАгро\" одобрили дивиденды за 9 месяцев в размере 309 рублей",
       "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 1.4,
+      "expectedImpactPct": 1.7,
       "marketReactionPct": 0.9,
-      "gapPct": 0.5,
+      "gapPct": 0.8,
       "reaction": "confirmed",
       "horizon": "1–5 дней",
-      "confidence": 70,
-      "sourceQuality": 0.25,
+      "confidence": 74,
+      "sourceQuality": 0.5,
       "official": false,
-      "strength": 4.1,
+      "strength": 4.5,
       "source": {
-        "publisher": "MarketTwits",
-        "url": "https://t.me/markettwits/396055"
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/aktsionery-fosagro-odobrili-dividendy-za-9-mesyatsev-v-razmere-309-rubley-20261207-0959/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    },
+    {
+      "ticker": "LKOH",
+      "name": "Лукойл",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "Рынок пытается закрепиться в плюсе",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.6,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 77,
+      "sourceQuality": 0.58,
+      "official": false,
+      "strength": 4.5,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/rynok-pytaetsya-zakrepitsya-v-plyuse-20261208-0911/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       }
     }
   ],
@@ -263,7 +297,7 @@
           "dayChange": 0.9
         }
       ],
-      "why": "PHOR: ❗️🇷🇺#PHOR #дивиденд акционеры ФОСАГРО одобрили дивиденды 9м 2026г 309 РУБ/АКЦ отсечка - 13 декабря ————————————- ранее ФосАгро вынесла на собрание акционеров 4 варианта решений по дивидендам: 309 руб, 231 руб, 156 руб ил…"
+      "why": "PHOR: Акционеры \"ФосАгро\" одобрили дивиденды за 9 месяцев в размере 309 рублей"
     },
     {
       "id": "health",
@@ -320,39 +354,39 @@
   ],
   "urgent": [
     {
-      "ticker": "VTBR",
+      "ticker": "GAZP",
       "hashtags": [
-        "#ВТБ",
-        "#VTBR"
+        "#Газпром",
+        "#GAZP"
       ],
-      "action": "BUY",
-      "strength": 66,
-      "sentimentScore": 0.4,
-      "impactEstimatePct": 1.6,
-      "impactConfidence": 73,
+      "action": "SELL",
+      "strength": 68,
+      "sentimentScore": -0.44,
+      "impactEstimatePct": -1.7,
+      "impactConfidence": 74,
       "entityConfidence": 90,
       "impactModel": "rules-v1",
-      "eventType": "dividend",
-      "eventSeverity": 30,
+      "eventType": "sanctions",
+      "eventSeverity": 80,
       "noveltyScore": 1.0,
       "sourceQuality": 0.5,
       "marketReaction": null,
-      "title": "Акционеры «ИНАРКТИКА» и «РУСАЛа» проголосуют по дивидендам, ВТБ начнет допэмиссию – основные события 4 декабря",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "publishedAt": "Thu, 03 Dec 2026 19:56:03 +0300",
-      "expiresAt": "2026-12-07T03:56:03.708045+03:00",
+      "title": "Акции «Газпрома» лидируют в росте утром на надеждах на санкционные послабления ЕС против России",
+      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
+      "publishedAt": "Mon, 07 Dec 2026 07:46:31 +0300",
+      "expiresAt": "2026-12-10T09:44:52.331666+03:00",
       "source": {
         "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/aktsionery-inarktika-i-rusala-progolosuyut-po-dividendam-vtb-nachnet-dopemissiyu-osnovnye-sobytiya-4-dekabrya-20261204-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        "url": "https://www.finam.ru/publications/item/aktsii-gazproma-lidiruyut-v-roste-utrom-na-nadezhdakh-na-sanktsionnye-poslableniya-es-protiv-rossii-20261207-0818/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       },
       "sources": [
         {
           "publisher": "Финам: компании",
-          "url": "https://www.finam.ru/publications/item/aktsionery-inarktika-i-rusala-progolosuyut-po-dividendam-vtb-nachnet-dopemissiyu-osnovnye-sobytiya-4-dekabrya-20261204-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+          "url": "https://www.finam.ru/publications/item/aktsii-gazproma-lidiruyut-v-roste-utrom-na-nadezhdakh-na-sanktsionnye-poslableniya-es-protiv-rossii-20261207-0818/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
         }
       ],
       "sourceCount": 1,
-      "signalScore": 61.25
+      "signalScore": 75.16
     },
     {
       "ticker": "PHOR",
@@ -363,35 +397,74 @@
       "action": "BUY",
       "strength": 66,
       "sentimentScore": 0.4,
-      "impactEstimatePct": 1.4,
-      "impactConfidence": 70,
-      "entityConfidence": 90,
+      "impactEstimatePct": 1.7,
+      "impactConfidence": 74,
+      "entityConfidence": 95,
       "impactModel": "rules-v1",
       "eventType": "dividend",
       "eventSeverity": 30,
       "noveltyScore": 1.0,
-      "sourceQuality": 0.25,
+      "sourceQuality": 0.5,
       "marketReaction": {
         "dayChangePct": 0.9,
         "confirmed": false,
         "divergence": false
       },
-      "title": "❗️🇷🇺#PHOR #дивиденд акционеры ФОСАГРО одобрили дивиденды 9м 2026г 309 РУБ/АКЦ отсечка - 13 декабря ————————————- ранее ФосАгро вынесла на собрание акционеров 4 варианта решений по дивидендам: 309 руб, 231 руб, 156 руб ил…",
+      "title": "Акционеры \"ФосАгро\" одобрили дивиденды за 9 месяцев в размере 309 рублей",
       "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "publishedAt": "2026-12-04T22:00:58+00:00",
-      "expiresAt": "2026-12-07T03:56:03.725521+03:00",
+      "publishedAt": "Mon, 07 Dec 2026 09:54:55 +0300",
+      "expiresAt": "2026-12-10T09:44:52.329567+03:00",
       "source": {
-        "publisher": "MarketTwits",
-        "url": "https://t.me/markettwits/396055"
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/aktsionery-fosagro-odobrili-dividendy-za-9-mesyatsev-v-razmere-309-rubley-20261207-0959/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       },
       "sources": [
         {
-          "publisher": "MarketTwits",
-          "url": "https://t.me/markettwits/396055"
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/aktsionery-fosagro-odobrili-dividendy-za-9-mesyatsev-v-razmere-309-rubley-20261207-0959/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
         }
       ],
       "sourceCount": 1,
-      "signalScore": 58.34
+      "signalScore": 62.44
+    },
+    {
+      "ticker": "LKOH",
+      "hashtags": [
+        "#Лукойл",
+        "#LKOH"
+      ],
+      "action": "BUY",
+      "strength": 66,
+      "sentimentScore": 0.4,
+      "impactEstimatePct": 1.6,
+      "impactConfidence": 77,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "dividend",
+      "eventSeverity": 30,
+      "noveltyScore": 0.78,
+      "sourceQuality": 0.58,
+      "marketReaction": null,
+      "title": "Рынок пытается закрепиться в плюсе",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Tue, 08 Dec 2026 09:11:54 +0300",
+      "expiresAt": "2026-12-10T09:44:52.320122+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/rynok-pytaetsya-zakrepitsya-v-plyuse-20261208-0911/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/rynok-pytaetsya-zakrepitsya-v-plyuse-20261208-0911/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        },
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/posledniy-den-pokupki-lukoyla-pod-dividendy-osnovnye-sobytiya-8-dekabrya-20261208-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 2,
+      "signalScore": 60.45
     }
   ],
   "scalp": [
@@ -445,37 +518,11 @@
   "highCouponIssues": [],
   "dividendCalendar": [
     {
-      "secid": "VSEH",
-      "name": "ВИ.ру",
-      "cutoffDate": "2026-12-07",
-      "dividendRub": 7.0,
-      "yieldPct": 7.99,
-      "currency": "RUB",
-      "status": "recommended",
-      "source": {
-        "publisher": "Snowball Income",
-        "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
-      }
-    },
-    {
-      "secid": "ONHNFG",
-      "name": "HENDERS",
-      "cutoffDate": "2026-12-07",
-      "dividendRub": 8.0,
-      "yieldPct": 2.94,
-      "currency": "RUB",
-      "status": "announced",
-      "source": {
-        "publisher": "Snowball Income",
-        "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
-      }
-    },
-    {
       "secid": "LKOH",
       "name": "НК ЛУКОЙЛ",
       "cutoffDate": "2026-12-09",
       "dividendRub": 535.0,
-      "yieldPct": 9.2,
+      "yieldPct": 9.26,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -488,7 +535,7 @@
       "name": "БАНК УРАЛСИБ",
       "cutoffDate": "2026-12-11",
       "dividendRub": 0.0278,
-      "yieldPct": 15.14,
+      "yieldPct": 15.3,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -501,7 +548,7 @@
       "name": "КЦ ИКС 5",
       "cutoffDate": "2026-12-11",
       "dividendRub": 204.0,
-      "yieldPct": 8.93,
+      "yieldPct": 9.09,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -514,9 +561,9 @@
       "name": "ФосАгро",
       "cutoffDate": "2026-12-13",
       "dividendRub": 309.0,
-      "yieldPct": 6.06,
+      "yieldPct": 5.95,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -540,9 +587,9 @@
       "name": "Т-Технологии",
       "cutoffDate": "2026-12-14",
       "dividendRub": 4.8,
-      "yieldPct": 1.72,
+      "yieldPct": 1.7,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -553,7 +600,7 @@
       "name": "Липецкая энергосбыт.ком.ОАО",
       "cutoffDate": "2026-12-15",
       "dividendRub": 15.11,
-      "yieldPct": 16.79,
+      "yieldPct": 17.12,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -566,7 +613,7 @@
       "name": "Мордовск.энергсбыт.комп.ао",
       "cutoffDate": "2026-12-15",
       "dividendRub": 0.1309,
-      "yieldPct": 11.54,
+      "yieldPct": 11.7,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -581,7 +628,7 @@
       "dividendRub": 10.0,
       "yieldPct": 3.06,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -592,7 +639,7 @@
       "name": "В2В-РТС",
       "cutoffDate": "2026-12-21",
       "dividendRub": 5.59,
-      "yieldPct": 4.19,
+      "yieldPct": 4.21,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -605,7 +652,7 @@
       "name": "В2В-РТС",
       "cutoffDate": "2026-12-21",
       "dividendRub": 4.21,
-      "yieldPct": 3.15,
+      "yieldPct": 3.17,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -618,7 +665,7 @@
       "name": "Диасофт",
       "cutoffDate": "2026-12-22",
       "dividendRub": 16.0,
-      "yieldPct": 1.29,
+      "yieldPct": 1.34,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -631,7 +678,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 17.22,
+      "yieldPct": 17.62,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -644,7 +691,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 3.03,
+      "yieldPct": 3.06,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -657,7 +704,7 @@
       "name": "ОзонФарм",
       "cutoffDate": "2026-12-29",
       "dividendRub": 0.51,
-      "yieldPct": 1.16,
+      "yieldPct": 1.19,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -683,7 +730,7 @@
       "name": "Светофор Групп",
       "cutoffDate": "2027-01-08",
       "dividendRub": 0.0448,
-      "yieldPct": 0.5,
+      "yieldPct": 0.51,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -709,7 +756,7 @@
       "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.95,
+      "yieldPct": 5.97,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -722,7 +769,7 @@
       "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.93,
+      "yieldPct": 5.95,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -735,7 +782,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 3.88,
+      "yieldPct": 4.03,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -748,7 +795,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 21.63,
+      "yieldPct": 22.43,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -761,7 +808,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 21.56,
+      "yieldPct": 21.44,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -774,7 +821,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.6,
+      "yieldPct": 3.66,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -787,7 +834,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 2.98,
+      "yieldPct": 3.02,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -800,7 +847,20 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.2,
+      "yieldPct": 4.22,
+      "currency": "RUB",
+      "status": "recommended",
+      "source": {
+        "publisher": "Snowball Income",
+        "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
+      }
+    },
+    {
+      "secid": "UDMN",
+      "name": "Удмуртнфт",
+      "cutoffDate": "2027-01-18",
+      "dividendRub": 280.73,
+      "yieldPct": 1.48,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -1053,11 +1113,11 @@
       "name": "ФосАгро",
       "price": 5055.0,
       "dayChange": 0.9,
-      "targetPrice": 5392.08,
+      "targetPrice": 5368.88,
       "dividend12m": 671.0,
-      "priceReturn": 6.7,
+      "priceReturn": 6.2,
       "dividendYield": 13.3,
-      "expectedReturn": 19.9,
+      "expectedReturn": 19.5,
       "confidence": 86,
       "financialTrend": 74,
       "return3m": -8.1,
@@ -1066,7 +1126,7 @@
       "targetDrivers": {
         "impulse": -2.5,
         "fundamental": 6.7,
-        "news": 1.3,
+        "news": 0.9,
         "macro": 1.1
       },
       "sector": "commodity",
@@ -3044,42 +3104,54 @@
       "hit1d": null
     },
     {
-      "id": "VTBR|BUY|акционерыинарктикаирусалапроголосуютподивидендамвтбначнетдопэмиссиюосновныесобыт",
-      "ticker": "VTBR",
-      "action": "BUY",
-      "eventType": "dividend",
-      "emittedAt": "Thu, 03 Dec 2026 19:56:03 +0300",
+      "id": "GAZP|SELL|акциигазпромалидируютвростеутромнанадеждахнасанкционныепослабленияеспротивроссии",
+      "ticker": "GAZP",
+      "action": "SELL",
+      "eventType": "sanctions",
+      "emittedAt": "Mon, 07 Dec 2026 07:46:31 +0300",
       "priceAtEmit": 0.0,
-      "expectedImpactPct": 1.6,
-      "confidence": 73,
+      "expectedImpactPct": -1.7,
+      "confidence": 74,
       "return1d": null,
       "hit1d": null
     },
     {
-      "id": "PHOR|BUY|phorдивидендакционерыфосагроодобрилидивиденды9м2026г309рубакцотсечка13декабряран",
+      "id": "PHOR|BUY|акционерыфосагроодобрилидивидендыза9месяцеввразмере309рублей",
       "ticker": "PHOR",
       "action": "BUY",
       "eventType": "dividend",
-      "emittedAt": "2026-12-04T22:00:58+00:00",
+      "emittedAt": "Mon, 07 Dec 2026 09:54:55 +0300",
       "priceAtEmit": 5055.0,
-      "expectedImpactPct": 1.4,
-      "confidence": 70,
+      "expectedImpactPct": 1.7,
+      "confidence": 74,
+      "return1d": 0.0,
+      "hit1d": false
+    },
+    {
+      "id": "LKOH|BUY|рынокпытаетсязакрепитьсявплюсе",
+      "ticker": "LKOH",
+      "action": "BUY",
+      "eventType": "dividend",
+      "emittedAt": "Tue, 08 Dec 2026 09:11:54 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.6,
+      "confidence": 77,
       "return1d": null,
       "hit1d": null
     }
   ],
   "signalPerformance": {
-    "n": 28,
+    "n": 29,
     "pending": 87,
-    "hitRate": 0.357,
-    "avgReturn": -0.43,
+    "hitRate": 0.345,
+    "avgReturn": -0.42,
     "highConfidenceHitRate": 0.545,
     "byEvent": [
       {
         "eventType": "dividend",
-        "n": 14,
-        "hitRate": 0.286,
-        "avgReturn": -0.75
+        "n": 15,
+        "hitRate": 0.267,
+        "avgReturn": -0.7
       },
       {
         "eventType": "report",
@@ -3126,15 +3198,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 191,
+    "fetched": 189,
     "expired": 15,
-    "lowImpact": 154,
-    "unlinked": 20,
-    "duplicatesMerged": 0,
-    "signals": 2,
-    "dedupRate": 0.0,
+    "lowImpact": 148,
+    "unlinked": 22,
+    "duplicatesMerged": 1,
+    "signals": 3,
+    "dedupRate": 0.25,
     "impactAccuracy": null,
-    "latencyMs": 70,
+    "latencyMs": 75,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -3148,12 +3220,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 2519 мс"
+      "detail": "10 инструментов · 1984 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 10479 мс"
+      "detail": "10 инструментов · 7823 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -3163,7 +3235,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "28 отсечек · 1956 мс"
+      "detail": "27 отсечек · 1561 мс"
     },
     {
       "source": "Московская биржа",
@@ -3183,10 +3255,10 @@
     {
       "source": "Банк России",
       "status": "ok",
-      "detail": "11 сообщений"
+      "detail": "14 сообщений"
     },
     {
-      "source": "Финам: компании",
+      "source": "Коммерсантъ",
       "status": "ok",
       "detail": "40 сообщений"
     },
@@ -3196,9 +3268,9 @@
       "detail": "40 сообщений"
     },
     {
-      "source": "Коммерсантъ",
+      "source": "Финам: компании",
       "status": "ok",
-      "detail": "15 сообщений"
+      "detail": "40 сообщений"
     },
     {
       "source": "MarketTwits",
@@ -3216,14 +3288,14 @@
       "detail": "Не удалось загрузить https://www.rosneft.ru/press/releases/rss/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: "
     },
     {
-      "source": "РБК",
-      "status": "ok",
-      "detail": "30 сообщений"
-    },
-    {
       "source": "Газпром",
       "status": "error",
       "detail": "Не удалось загрузить https://www.gazprom.ru/rss/: <urlopen error timed out>"
+    },
+    {
+      "source": "РБК",
+      "status": "error",
+      "detail": "Не удалось загрузить https://rssexport.rbc.ru/rbcnews/news/30/full.rss: The read operation timed out"
     }
   ],
   "disclaimer": "Информация не является индивидуальной инвестиционной рекомендацией. Прогнозы и дивиденды не гарантированы."
