@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:52:47+03:00",
+  "generatedAt": "2026-12-11T01:36:13+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -69,24 +69,65 @@
     "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
   },
   "marketPulse": {
-    "catalyst": null,
+    "catalyst": {
+      "ticker": "YDEX",
+      "name": "Яндекс",
+      "action": "BUY",
+      "eventType": "buyback",
+      "title": "«Яндекс» рассчитывает сохранить дивиденды-2026 на уровне не ниже 110 рублей на акцию",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 3.5,
+      "marketReactionPct": 0.0,
+      "gapPct": 3.5,
+      "reaction": "underreaction",
+      "horizon": "1–5 дней",
+      "confidence": 92,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 10,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/yandeks-rasschityvaet-sokhranit-dividendy-2026-na-urovne-ne-nizhe-110-rubley-na-aktsiyu-20261210-1019/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    },
     "mover": {
       "ticker": "X5",
       "name": "X5",
       "dayChange": 2.81
     },
     "anomaly": {
-      "ticker": "X5",
-      "title": "X5 +2.8% без свежего катализатора в ленте",
-      "kind": "mover",
-      "label": "сильное движение без явного события в снимке",
-      "expectedImpactPct": 0,
-      "marketReactionPct": 2.81,
-      "eventType": "other"
+      "ticker": "YDEX",
+      "title": "«Яндекс» рассчитывает сохранить дивиденды-2026 на уровне не ниже 110 рублей на акцию",
+      "kind": "underreaction",
+      "label": "сильный катализатор, слабая реакция рынка",
+      "expectedImpactPct": 3.5,
+      "marketReactionPct": 0.0,
+      "eventType": "buyback"
     }
   },
   "sinceLastUpdate": {
-    "newSignals": [],
+    "newSignals": [
+      {
+        "ticker": "YDEX",
+        "title": "«Яндекс» рассчитывает сохранить дивиденды-2026 на уровне не ниже 110 рублей на акцию",
+        "action": "BUY"
+      },
+      {
+        "ticker": "YDEX",
+        "title": "Акции «Яндекса» подскочили на заявлениях о прибыли и дивидендах",
+        "action": "BUY"
+      },
+      {
+        "ticker": "X5",
+        "title": "Владимир Путин подведет итоги года в прямом эфире – основные события 10 декабря",
+        "action": "BUY"
+      },
+      {
+        "ticker": "SVCB",
+        "title": "❗️🇷🇺#SVCB #оферта Совкомбанк будет выкупать акции у акционеров, несогласных с планирующейся реорганизацией, по цене не ниже 10,47 руб. за бумагу, точную цену определит наблюдательный совет, сообщили \"Интерфаксу\" в пресс-…",
+        "action": "BUY"
+      }
+    ],
     "confidenceChanges": [],
     "flips": [],
     "enteredTop10": [],
@@ -106,27 +147,137 @@
         "SBER"
       ],
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
-    }
-  ],
-  "catalysts": [],
-  "anomalies": [
-    {
-      "ticker": "X5",
-      "title": "X5 +2.8% без свежего катализатора в ленте",
-      "kind": "mover",
-      "label": "сильное движение без явного события в снимке",
-      "expectedImpactPct": 0,
-      "marketReactionPct": 2.81,
-      "eventType": "other"
     },
     {
-      "ticker": "CNRU",
-      "title": "CNRU -1.5% без свежего катализатора в ленте",
-      "kind": "mover",
-      "label": "сильное движение без явного события в снимке",
-      "expectedImpactPct": 0,
-      "marketReactionPct": -1.46,
-      "eventType": "other"
+      "title": "«Яндекс» рассчитывает сохранить дивиденды-2026 на уровне не ниже 110 рублей на акцию",
+      "positive": [
+        "YDEX"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
+    },
+    {
+      "title": "Акции «Яндекса» подскочили на заявлениях о прибыли и дивидендах",
+      "positive": [
+        "YDEX"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
+    },
+    {
+      "title": "Владимир Путин подведет итоги года в прямом эфире – основные события 10 декабря",
+      "positive": [
+        "X5",
+        "HNFG"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
+    }
+  ],
+  "catalysts": [
+    {
+      "ticker": "YDEX",
+      "name": "Яндекс",
+      "action": "BUY",
+      "eventType": "buyback",
+      "title": "«Яндекс» рассчитывает сохранить дивиденды-2026 на уровне не ниже 110 рублей на акцию",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 3.5,
+      "marketReactionPct": 0.0,
+      "gapPct": 3.5,
+      "reaction": "underreaction",
+      "horizon": "1–5 дней",
+      "confidence": 92,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 10,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/yandeks-rasschityvaet-sokhranit-dividendy-2026-na-urovne-ne-nizhe-110-rubley-na-aktsiyu-20261210-1019/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    },
+    {
+      "ticker": "YDEX",
+      "name": "Яндекс",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "Акции «Яндекса» подскочили на заявлениях о прибыли и дивидендах",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.7,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.7,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 74,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.5,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/aktsii-yandeksa-podskochili-na-zayavleniya-o-pribyli-i-dividendakh-20261210-1034/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    },
+    {
+      "ticker": "X5",
+      "name": "X5",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "Владимир Путин подведет итоги года в прямом эфире – основные события 10 декабря",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 2.81,
+      "gapPct": -1.21,
+      "reaction": "overreaction",
+      "horizon": "1–5 дней",
+      "confidence": 73,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.4,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/vladimir-putin-podvedet-itogi-goda-v-pryamom-efire-osnovnye-sobytiya-10-dekabrya-20261210-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    },
+    {
+      "ticker": "SVCB",
+      "name": "SVCB",
+      "action": "BUY",
+      "eventType": "buyback",
+      "title": "❗️🇷🇺#SVCB #оферта Совкомбанк будет выкупать акции у акционеров, несогласных с планирующейся реорганизацией, по цене не ниже 10,47 руб. за бумагу, точную цену определит наблюдательный совет, сообщили \"Интерфаксу\" в пресс-…",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.3,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.3,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 68,
+      "sourceQuality": 0.25,
+      "official": false,
+      "strength": 3.9,
+      "source": {
+        "publisher": "MarketTwits",
+        "url": "https://t.me/markettwits/396799"
+      }
+    }
+  ],
+  "anomalies": [
+    {
+      "ticker": "YDEX",
+      "title": "«Яндекс» рассчитывает сохранить дивиденды-2026 на уровне не ниже 110 рублей на акцию",
+      "kind": "underreaction",
+      "label": "сильный катализатор, слабая реакция рынка",
+      "expectedImpactPct": 3.5,
+      "marketReactionPct": 0.0,
+      "eventType": "buyback"
+    },
+    {
+      "ticker": "X5",
+      "title": "Владимир Путин подведет итоги года в прямом эфире – основные события 10 декабря",
+      "kind": "overreaction",
+      "label": "движение сильнее сценарного impact",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 2.81,
+      "eventType": "dividend"
     }
   ],
   "sectors": [
@@ -224,10 +375,154 @@
           "dayChange": 2.81
         }
       ],
-      "why": "Движение внутри сектора без единого заголовка в срочной ленте."
+      "why": "X5: Владимир Путин подведет итоги года в прямом эфире – основные события 10 декабря"
     }
   ],
-  "urgent": [],
+  "urgent": [
+    {
+      "ticker": "YDEX",
+      "hashtags": [
+        "#Яндекс",
+        "#YDEX"
+      ],
+      "action": "BUY",
+      "strength": 90,
+      "sentimentScore": 0.93,
+      "impactEstimatePct": 3.5,
+      "impactConfidence": 92,
+      "entityConfidence": 95,
+      "impactModel": "rules-v1",
+      "eventType": "buyback",
+      "eventSeverity": 40,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "«Яндекс» рассчитывает сохранить дивиденды-2026 на уровне не ниже 110 рублей на акцию",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Thu, 10 Dec 2026 10:19:13 +0300",
+      "expiresAt": "2026-12-12T01:35:53.798949+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/yandeks-rasschityvaet-sokhranit-dividendy-2026-na-urovne-ne-nizhe-110-rubley-na-aktsiyu-20261210-1019/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/yandeks-rasschityvaet-sokhranit-dividendy-2026-na-urovne-ne-nizhe-110-rubley-na-aktsiyu-20261210-1019/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 68.09
+    },
+    {
+      "ticker": "YDEX",
+      "hashtags": [
+        "#Яндекс",
+        "#YDEX"
+      ],
+      "action": "BUY",
+      "strength": 66,
+      "sentimentScore": 0.4,
+      "impactEstimatePct": 1.7,
+      "impactConfidence": 74,
+      "entityConfidence": 95,
+      "impactModel": "rules-v1",
+      "eventType": "dividend",
+      "eventSeverity": 30,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "Акции «Яндекса» подскочили на заявлениях о прибыли и дивидендах",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Thu, 10 Dec 2026 10:34:34 +0300",
+      "expiresAt": "2026-12-13T01:35:53.797765+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/aktsii-yandeksa-podskochili-na-zayavleniya-o-pribyli-i-dividendakh-20261210-1034/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/aktsii-yandeksa-podskochili-na-zayavleniya-o-pribyli-i-dividendakh-20261210-1034/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 61.31
+    },
+    {
+      "ticker": "X5",
+      "hashtags": [
+        "#X5",
+        "#X5"
+      ],
+      "action": "BUY",
+      "strength": 66,
+      "sentimentScore": 0.4,
+      "impactEstimatePct": 1.6,
+      "impactConfidence": 73,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "dividend",
+      "eventSeverity": 30,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": {
+        "dayChangePct": 2.81,
+        "confirmed": true,
+        "divergence": false
+      },
+      "title": "Владимир Путин подведет итоги года в прямом эфире – основные события 10 декабря",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Wed, 09 Dec 2026 19:55:31 +0300",
+      "expiresAt": "2026-12-13T01:35:53.803031+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/vladimir-putin-podvedet-itogi-goda-v-pryamom-efire-osnovnye-sobytiya-10-dekabrya-20261210-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/vladimir-putin-podvedet-itogi-goda-v-pryamom-efire-osnovnye-sobytiya-10-dekabrya-20261210-0900/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 61.07
+    },
+    {
+      "ticker": "SVCB",
+      "hashtags": [
+        "#SVCB"
+      ],
+      "action": "BUY",
+      "strength": 72,
+      "sentimentScore": 0.53,
+      "impactEstimatePct": 1.3,
+      "impactConfidence": 68,
+      "entityConfidence": 65,
+      "impactModel": "rules-v1",
+      "eventType": "buyback",
+      "eventSeverity": 40,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.25,
+      "marketReaction": null,
+      "title": "❗️🇷🇺#SVCB #оферта Совкомбанк будет выкупать акции у акционеров, несогласных с планирующейся реорганизацией, по цене не ниже 10,47 руб. за бумагу, точную цену определит наблюдательный совет, сообщили \"Интерфаксу\" в пресс-…",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "2026-12-10T15:41:43+00:00",
+      "expiresAt": "2026-12-13T01:35:53.823416+03:00",
+      "source": {
+        "publisher": "MarketTwits",
+        "url": "https://t.me/markettwits/396799"
+      },
+      "sources": [
+        {
+          "publisher": "MarketTwits",
+          "url": "https://t.me/markettwits/396799"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 55.31
+    }
+  ],
   "scalp": [
     {
       "ticker": "MTSS",
@@ -279,24 +574,11 @@
   "highCouponIssues": [],
   "dividendCalendar": [
     {
-      "secid": "LKOH",
-      "name": "НК ЛУКОЙЛ",
-      "cutoffDate": "2026-12-09",
-      "dividendRub": 535.0,
-      "yieldPct": 10.02,
-      "currency": "RUB",
-      "status": "announced",
-      "source": {
-        "publisher": "Snowball Income",
-        "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
-      }
-    },
-    {
       "secid": "USBN",
       "name": "БАНК УРАЛСИБ",
       "cutoffDate": "2026-12-11",
       "dividendRub": 0.0278,
-      "yieldPct": 15.43,
+      "yieldPct": 15.42,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -309,7 +591,7 @@
       "name": "КЦ ИКС 5",
       "cutoffDate": "2026-12-11",
       "dividendRub": 204.0,
-      "yieldPct": 9.19,
+      "yieldPct": 9.25,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -322,7 +604,7 @@
       "name": "ФосАгро",
       "cutoffDate": "2026-12-13",
       "dividendRub": 309.0,
-      "yieldPct": 6.07,
+      "yieldPct": 6.0,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -335,7 +617,7 @@
       "name": "Займер",
       "cutoffDate": "2026-12-13",
       "dividendRub": 7.14,
-      "yieldPct": 5.49,
+      "yieldPct": 5.52,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -348,7 +630,7 @@
       "name": "Т-Технологии",
       "cutoffDate": "2026-12-14",
       "dividendRub": 4.8,
-      "yieldPct": 1.68,
+      "yieldPct": 1.67,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -361,7 +643,7 @@
       "name": "Липецкая энергосбыт.ком.ОАО",
       "cutoffDate": "2026-12-15",
       "dividendRub": 15.11,
-      "yieldPct": 17.02,
+      "yieldPct": 16.97,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -374,7 +656,7 @@
       "name": "Мордовск.энергсбыт.комп.ао",
       "cutoffDate": "2026-12-15",
       "dividendRub": 0.1309,
-      "yieldPct": 11.79,
+      "yieldPct": 11.94,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -387,7 +669,7 @@
       "name": "Инарктика",
       "cutoffDate": "2026-12-15",
       "dividendRub": 10.0,
-      "yieldPct": 3.1,
+      "yieldPct": 3.13,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -400,7 +682,7 @@
       "name": "В2В-РТС",
       "cutoffDate": "2026-12-21",
       "dividendRub": 5.59,
-      "yieldPct": 4.23,
+      "yieldPct": 4.25,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -413,7 +695,7 @@
       "name": "В2В-РТС",
       "cutoffDate": "2026-12-21",
       "dividendRub": 4.21,
-      "yieldPct": 3.19,
+      "yieldPct": 3.2,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -426,7 +708,7 @@
       "name": "Диасофт",
       "cutoffDate": "2026-12-22",
       "dividendRub": 16.0,
-      "yieldPct": 1.33,
+      "yieldPct": 1.34,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -439,7 +721,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 17.37,
+      "yieldPct": 17.11,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -452,7 +734,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 3.17,
+      "yieldPct": 3.14,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -465,7 +747,7 @@
       "name": "ОзонФарм",
       "cutoffDate": "2026-12-29",
       "dividendRub": 0.51,
-      "yieldPct": 1.17,
+      "yieldPct": 1.18,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -478,7 +760,7 @@
       "name": "Европлан",
       "cutoffDate": "2027-01-08",
       "dividendRub": 87.0,
-      "yieldPct": 13.21,
+      "yieldPct": 13.14,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -491,7 +773,7 @@
       "name": "Светофор Групп",
       "cutoffDate": "2027-01-08",
       "dividendRub": 0.0448,
-      "yieldPct": 0.5,
+      "yieldPct": 0.51,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -517,7 +799,7 @@
       "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.96,
+      "yieldPct": 5.99,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -530,7 +812,7 @@
       "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.87,
+      "yieldPct": 5.93,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -543,7 +825,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.0,
+      "yieldPct": 4.02,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -556,7 +838,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.22,
+      "yieldPct": 22.09,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -569,7 +851,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 21.82,
+      "yieldPct": 21.95,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -582,7 +864,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.68,
+      "yieldPct": 3.65,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -595,7 +877,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 2.96,
+      "yieldPct": 2.97,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -608,7 +890,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.26,
+      "yieldPct": 4.24,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -621,7 +903,7 @@
       "name": "Удмуртнфт",
       "cutoffDate": "2027-01-18",
       "dividendRub": 280.73,
-      "yieldPct": 1.51,
+      "yieldPct": 1.48,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -636,11 +918,11 @@
       "name": "X5",
       "price": 1922.0,
       "dayChange": 2.81,
-      "targetPrice": 2121.89,
+      "targetPrice": 2133.63,
       "dividend12m": 530.0,
-      "priceReturn": 10.4,
+      "priceReturn": 11.0,
       "dividendYield": 27.6,
-      "expectedReturn": 38.0,
+      "expectedReturn": 38.6,
       "confidence": 88,
       "financialTrend": 90,
       "return3m": -2.5,
@@ -649,7 +931,7 @@
       "targetDrivers": {
         "impulse": -3.2,
         "fundamental": 11.2,
-        "news": 0.0,
+        "news": 0.6,
         "macro": 2.4
       },
       "sector": "retail",
@@ -663,7 +945,7 @@
           "url": "https://iss.moex.com/iss/reference/"
         }
       ],
-      "stance": "WATCH"
+      "stance": "BUY"
     },
     {
       "secid": "SBER",
@@ -2863,20 +3145,68 @@
       "confidence": 70,
       "return1d": null,
       "hit1d": null
+    },
+    {
+      "id": "YDEX|BUY|яндексрассчитываетсохранитьдивиденды2026науровненениже110рублейнаакцию",
+      "ticker": "YDEX",
+      "action": "BUY",
+      "eventType": "buyback",
+      "emittedAt": "Thu, 10 Dec 2026 10:19:13 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 3.5,
+      "confidence": 92,
+      "return1d": null,
+      "hit1d": null
+    },
+    {
+      "id": "YDEX|BUY|акциияндексаподскочилиназаявленияхоприбылиидивидендах",
+      "ticker": "YDEX",
+      "action": "BUY",
+      "eventType": "dividend",
+      "emittedAt": "Thu, 10 Dec 2026 10:34:34 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.7,
+      "confidence": 74,
+      "return1d": null,
+      "hit1d": null
+    },
+    {
+      "id": "X5|BUY|владимирпутинподведетитогигодавпрямомэфиреосновныесобытия10декабря",
+      "ticker": "X5",
+      "action": "BUY",
+      "eventType": "dividend",
+      "emittedAt": "Wed, 09 Dec 2026 19:55:31 +0300",
+      "priceAtEmit": 1922.0,
+      "expectedImpactPct": 1.6,
+      "confidence": 73,
+      "return1d": 0.0,
+      "hit1d": false
+    },
+    {
+      "id": "SVCB|BUY|svcbофертасовкомбанкбудетвыкупатьакцииуакционеровнесогласныхспланирующейсяреорга",
+      "ticker": "SVCB",
+      "action": "BUY",
+      "eventType": "buyback",
+      "emittedAt": "2026-12-10T15:41:43+00:00",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.3,
+      "confidence": 68,
+      "return1d": null,
+      "hit1d": null
     }
   ],
   "signalPerformance": {
-    "n": 28,
-    "pending": 85,
-    "hitRate": 0.357,
-    "avgReturn": -0.43,
+    "n": 29,
+    "pending": 88,
+    "hitRate": 0.345,
+    "avgReturn": -0.42,
     "highConfidenceHitRate": 0.545,
     "byEvent": [
       {
         "eventType": "dividend",
-        "n": 14,
-        "hitRate": 0.286,
-        "avgReturn": -0.75
+        "n": 15,
+        "hitRate": 0.267,
+        "avgReturn": -0.7
       },
       {
         "eventType": "report",
@@ -2923,15 +3253,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 205,
+    "fetched": 202,
     "expired": 13,
-    "lowImpact": 168,
-    "unlinked": 24,
+    "lowImpact": 169,
+    "unlinked": 16,
     "duplicatesMerged": 0,
-    "signals": 0,
+    "signals": 4,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 53,
+    "latencyMs": 55,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2940,17 +3270,17 @@
     {
       "source": "MOEX: облигации",
       "status": "stale",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQOB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQCB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
     },
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 3188 мс"
+      "detail": "10 инструментов · 2710 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 10595 мс"
+      "detail": "10 инструментов · 10352 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2960,7 +3290,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "27 отсечек · 2289 мс"
+      "detail": "26 отсечек · 1993 мс"
     },
     {
       "source": "Московская биржа",
@@ -2973,12 +3303,17 @@
       "detail": "10 сообщений"
     },
     {
-      "source": "Ведомости",
+      "source": "Финам: компании",
       "status": "ok",
       "detail": "40 сообщений"
     },
     {
-      "source": "Финам: компании",
+      "source": "Интерфакс",
+      "status": "ok",
+      "detail": "25 сообщений"
+    },
+    {
+      "source": "Ведомости",
       "status": "ok",
       "detail": "40 сообщений"
     },
@@ -2988,19 +3323,14 @@
       "detail": "14 сообщений"
     },
     {
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "23 сообщений"
+    },
+    {
       "source": "MarketTwits",
       "status": "ok",
       "detail": "20 сообщений"
-    },
-    {
-      "source": "Интерфакс",
-      "status": "ok",
-      "detail": "25 сообщений"
-    },
-    {
-      "source": "Коммерсантъ",
-      "status": "ok",
-      "detail": "26 сообщений"
     },
     {
       "source": "Финам: облигации",
@@ -3008,14 +3338,14 @@
       "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
-      "source": "РБК",
-      "status": "ok",
-      "detail": "30 сообщений"
-    },
-    {
       "source": "Роснефть",
       "status": "error",
       "detail": "Не удалось загрузить https://www.rosneft.ru/press/releases/rss/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: "
+    },
+    {
+      "source": "РБК",
+      "status": "ok",
+      "detail": "30 сообщений"
     },
     {
       "source": "Газпром",
