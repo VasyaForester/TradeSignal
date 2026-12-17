@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:11:44+03:00",
+  "generatedAt": "2026-12-17T03:02:06+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -2793,15 +2793,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 200,
-    "expired": 15,
-    "lowImpact": 172,
-    "unlinked": 13,
+    "fetched": 218,
+    "expired": 16,
+    "lowImpact": 182,
+    "unlinked": 20,
     "duplicatesMerged": 0,
     "signals": 0,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 31,
+    "latencyMs": 51,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2815,12 +2815,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 2142 мс"
+      "detail": "10 инструментов · 2733 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 16197 мс"
+      "detail": "10 инструментов · 10163 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2830,7 +2830,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "17 отсечек · 1417 мс"
+      "detail": "17 отсечек · 1952 мс"
     },
     {
       "source": "Московская биржа",
@@ -2843,9 +2843,9 @@
       "detail": "10 сообщений"
     },
     {
-      "source": "Интерфакс",
+      "source": "Финам: компании",
       "status": "ok",
-      "detail": "25 сообщений"
+      "detail": "40 сообщений"
     },
     {
       "source": "Ведомости",
@@ -2858,19 +2858,14 @@
       "detail": "16 сообщений"
     },
     {
+      "source": "Интерфакс",
+      "status": "ok",
+      "detail": "25 сообщений"
+    },
+    {
       "source": "Коммерсантъ",
       "status": "ok",
-      "detail": "19 сообщений"
-    },
-    {
-      "source": "Финам: облигации",
-      "status": "error",
-      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "РБК",
-      "status": "ok",
-      "detail": "30 сообщений"
+      "detail": "37 сообщений"
     },
     {
       "source": "MarketTwits",
@@ -2878,9 +2873,14 @@
       "detail": "20 сообщений"
     },
     {
-      "source": "Финам: компании",
+      "source": "РБК",
       "status": "ok",
-      "detail": "40 сообщений"
+      "detail": "30 сообщений"
+    },
+    {
+      "source": "Финам: облигации",
+      "status": "error",
+      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
       "source": "Роснефть",
