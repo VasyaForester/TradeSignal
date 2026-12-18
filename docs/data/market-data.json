@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:37:44+03:00",
+  "generatedAt": "2026-12-18T15:40:36+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -69,7 +69,27 @@
     "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
   },
   "marketPulse": {
-    "catalyst": null,
+    "catalyst": {
+      "ticker": "VTBR",
+      "name": "ВТБ",
+      "action": "BUY",
+      "eventType": "report",
+      "title": "В стратегию ВТБ заложили увеличение чистой прибыли до ₽1 трлн в 2029 году",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.6,
+      "reaction": "confirmed",
+      "horizon": "1–3 дня",
+      "confidence": 73,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.4,
+      "source": {
+        "publisher": "РБК",
+        "url": "https://www.rbc.ru/rbcfreenews/6b250bf3d3d3dbbbe8acabc7"
+      }
+    },
     "mover": {
       "ticker": "X5",
       "name": "X5",
@@ -86,7 +106,13 @@
     }
   },
   "sinceLastUpdate": {
-    "newSignals": [],
+    "newSignals": [
+      {
+        "ticker": "VTBR",
+        "title": "В стратегию ВТБ заложили увеличение чистой прибыли до ₽1 трлн в 2029 году",
+        "action": "BUY"
+      }
+    ],
     "confidenceChanges": [],
     "flips": [],
     "enteredTop10": [],
@@ -106,9 +132,39 @@
         "SBER"
       ],
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
+    },
+    {
+      "title": "В стратегию ВТБ заложили увеличение чистой прибыли до ₽1 трлн в 2029 году",
+      "positive": [
+        "VTBR"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
     }
   ],
-  "catalysts": [],
+  "catalysts": [
+    {
+      "ticker": "VTBR",
+      "name": "ВТБ",
+      "action": "BUY",
+      "eventType": "report",
+      "title": "В стратегию ВТБ заложили увеличение чистой прибыли до ₽1 трлн в 2029 году",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.6,
+      "reaction": "confirmed",
+      "horizon": "1–3 дня",
+      "confidence": 73,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.4,
+      "source": {
+        "publisher": "РБК",
+        "url": "https://www.rbc.ru/rbcfreenews/6b250bf3d3d3dbbbe8acabc7"
+      }
+    }
+  ],
   "anomalies": [
     {
       "ticker": "X5",
@@ -227,7 +283,43 @@
       "why": "Движение внутри сектора без единого заголовка в срочной ленте."
     }
   ],
-  "urgent": [],
+  "urgent": [
+    {
+      "ticker": "VTBR",
+      "hashtags": [
+        "#ВТБ",
+        "#VTBR"
+      ],
+      "action": "BUY",
+      "strength": 66,
+      "sentimentScore": 0.4,
+      "impactEstimatePct": 1.6,
+      "impactConfidence": 73,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "report",
+      "eventSeverity": 25,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "В стратегию ВТБ заложили увеличение чистой прибыли до ₽1 трлн в 2029 году",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Fri, 18 Dec 2026 14:18:24 +0300",
+      "expiresAt": "2026-12-20T15:40:10.808400+03:00",
+      "source": {
+        "publisher": "РБК",
+        "url": "https://www.rbc.ru/rbcfreenews/6b250bf3d3d3dbbbe8acabc7"
+      },
+      "sources": [
+        {
+          "publisher": "РБК",
+          "url": "https://www.rbc.ru/rbcfreenews/6b250bf3d3d3dbbbe8acabc7"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 54.22
+    }
+  ],
   "scalp": [
     {
       "ticker": "MTSS",
@@ -283,7 +375,7 @@
       "name": "В2В-РТС",
       "cutoffDate": "2026-12-21",
       "dividendRub": 9.8,
-      "yieldPct": 7.2,
+      "yieldPct": 7.22,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -296,7 +388,7 @@
       "name": "Диасофт",
       "cutoffDate": "2026-12-22",
       "dividendRub": 16.0,
-      "yieldPct": 1.34,
+      "yieldPct": 1.35,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -309,7 +401,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 16.02,
+      "yieldPct": 16.08,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -322,7 +414,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 3.0,
+      "yieldPct": 2.93,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -348,7 +440,7 @@
       "name": "Европлан",
       "cutoffDate": "2027-01-08",
       "dividendRub": 87.0,
-      "yieldPct": 12.69,
+      "yieldPct": 12.62,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -361,7 +453,7 @@
       "name": "Светофор Групп",
       "cutoffDate": "2027-01-08",
       "dividendRub": 0.0448,
-      "yieldPct": 0.52,
+      "yieldPct": 0.53,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -387,7 +479,7 @@
       "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.84,
+      "yieldPct": 5.8,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -413,7 +505,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.01,
+      "yieldPct": 4.06,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -426,7 +518,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.1,
+      "yieldPct": 22.09,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -439,7 +531,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 21.3,
+      "yieldPct": 21.42,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -452,7 +544,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.58,
+      "yieldPct": 3.66,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -465,7 +557,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 2.96,
+      "yieldPct": 3.02,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -2733,11 +2825,23 @@
       "confidence": 70,
       "return1d": null,
       "hit1d": null
+    },
+    {
+      "id": "VTBR|BUY|встратегиювтбзаложилиувеличениечистойприбылидо1трлнв2029году",
+      "ticker": "VTBR",
+      "action": "BUY",
+      "eventType": "report",
+      "emittedAt": "Fri, 18 Dec 2026 14:18:24 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.6,
+      "confidence": 73,
+      "return1d": null,
+      "hit1d": null
     }
   ],
   "signalPerformance": {
     "n": 28,
-    "pending": 85,
+    "pending": 86,
     "hitRate": 0.357,
     "avgReturn": -0.43,
     "highConfidenceHitRate": 0.545,
@@ -2793,15 +2897,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 220,
-    "expired": 19,
-    "lowImpact": 177,
-    "unlinked": 24,
+    "fetched": 185,
+    "expired": 16,
+    "lowImpact": 139,
+    "unlinked": 29,
     "duplicatesMerged": 0,
-    "signals": 0,
+    "signals": 1,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 78,
+    "latencyMs": 51,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2815,12 +2919,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 2207 мс"
+      "detail": "10 инструментов · 4739 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 9691 мс"
+      "detail": "10 инструментов · 11370 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2830,7 +2934,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "17 отсечек · 1339 мс"
+      "detail": "17 отсечек · 1285 мс"
     },
     {
       "source": "Московская биржа",
@@ -2848,11 +2952,6 @@
       "detail": "40 сообщений"
     },
     {
-      "source": "Банк России",
-      "status": "ok",
-      "detail": "16 сообщений"
-    },
-    {
       "source": "Интерфакс",
       "status": "ok",
       "detail": "25 сообщений"
@@ -2863,6 +2962,16 @@
       "detail": "40 сообщений"
     },
     {
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "3 сообщений"
+    },
+    {
+      "source": "Банк России",
+      "status": "ok",
+      "detail": "17 сообщений"
+    },
+    {
       "source": "MarketTwits",
       "status": "ok",
       "detail": "20 сообщений"
@@ -2871,11 +2980,6 @@
       "source": "Финам: облигации",
       "status": "error",
       "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Коммерсантъ",
-      "status": "ok",
-      "detail": "39 сообщений"
     },
     {
       "source": "РБК",
