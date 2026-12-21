@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:11:06+03:00",
+  "generatedAt": "2026-12-22T02:00:53+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -2793,15 +2793,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 194,
-    "expired": 37,
-    "lowImpact": 151,
-    "unlinked": 6,
+    "fetched": 189,
+    "expired": 30,
+    "lowImpact": 148,
+    "unlinked": 11,
     "duplicatesMerged": 0,
     "signals": 0,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 34,
+    "latencyMs": 35,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2815,12 +2815,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 1637 мс"
+      "detail": "10 инструментов · 1560 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 12682 мс"
+      "detail": "10 инструментов · 13899 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2830,12 +2830,12 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "17 отсечек · 1244 мс"
+      "detail": "17 отсечек · 977 мс"
     },
     {
       "source": "Московская биржа",
       "status": "error",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/sitenews.json?iss.meta=off&start=0: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificat"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/sitenews.json?iss.meta=off&start=0: <urlopen error timed out>"
     },
     {
       "source": "Investing.com",
@@ -2843,7 +2843,12 @@
       "detail": "10 сообщений"
     },
     {
-      "source": "Финам: компании",
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "36 сообщений"
+    },
+    {
+      "source": "Ведомости",
       "status": "ok",
       "detail": "40 сообщений"
     },
@@ -2853,14 +2858,14 @@
       "detail": "25 сообщений"
     },
     {
-      "source": "Ведомости",
+      "source": "Финам: компании",
       "status": "ok",
       "detail": "40 сообщений"
     },
     {
-      "source": "Коммерсантъ",
+      "source": "MarketTwits",
       "status": "ok",
-      "detail": "11 сообщений"
+      "detail": "20 сообщений"
     },
     {
       "source": "Банк России",
@@ -2873,24 +2878,19 @@
       "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
-      "source": "MarketTwits",
-      "status": "ok",
-      "detail": "20 сообщений"
-    },
-    {
       "source": "Роснефть",
       "status": "error",
       "detail": "Не удалось загрузить https://www.rosneft.ru/press/releases/rss/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: "
     },
     {
-      "source": "РБК",
-      "status": "ok",
-      "detail": "30 сообщений"
-    },
-    {
       "source": "Газпром",
       "status": "error",
       "detail": "Не удалось загрузить https://www.gazprom.ru/rss/: <urlopen error timed out>"
+    },
+    {
+      "source": "РБК",
+      "status": "error",
+      "detail": "Не удалось загрузить https://rssexport.rbc.ru/rbcnews/news/30/full.rss: The read operation timed out"
     }
   ],
   "disclaimer": "Информация не является индивидуальной инвестиционной рекомендацией. Прогнозы и дивиденды не гарантированы."
