@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:57:22+03:00",
+  "generatedAt": "2026-12-22T23:25:19+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -283,7 +283,7 @@
       "name": "Диасофт",
       "cutoffDate": "2026-12-22",
       "dividendRub": 16.0,
-      "yieldPct": 1.36,
+      "yieldPct": 1.39,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -296,7 +296,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 16.72,
+      "yieldPct": 16.66,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -322,7 +322,7 @@
       "name": "ОзонФарм",
       "cutoffDate": "2026-12-29",
       "dividendRub": 0.51,
-      "yieldPct": 1.27,
+      "yieldPct": 1.24,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -374,7 +374,7 @@
       "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.89,
+      "yieldPct": 5.76,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -387,7 +387,7 @@
       "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.85,
+      "yieldPct": 5.72,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -400,7 +400,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.09,
+      "yieldPct": 4.17,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -413,7 +413,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.78,
+      "yieldPct": 22.79,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -426,7 +426,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.0,
+      "yieldPct": 21.82,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -439,7 +439,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.88,
+      "yieldPct": 3.7,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -452,7 +452,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 3.14,
+      "yieldPct": 3.07,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -465,7 +465,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.36,
+      "yieldPct": 4.25,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -2780,15 +2780,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 188,
+    "fetched": 211,
     "expired": 17,
-    "lowImpact": 156,
-    "unlinked": 15,
+    "lowImpact": 170,
+    "unlinked": 24,
     "duplicatesMerged": 0,
     "signals": 0,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 49,
+    "latencyMs": 62,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2802,12 +2802,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 1694 мс"
+      "detail": "10 инструментов · 2059 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 12585 мс"
+      "detail": "10 инструментов · 13643 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2817,7 +2817,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "16 отсечек · 1107 мс"
+      "detail": "16 отсечек · 1410 мс"
     },
     {
       "source": "Московская биржа",
@@ -2835,6 +2835,11 @@
       "detail": "40 сообщений"
     },
     {
+      "source": "Ведомости",
+      "status": "ok",
+      "detail": "40 сообщений"
+    },
+    {
       "source": "Интерфакс",
       "status": "ok",
       "detail": "25 сообщений"
@@ -2842,27 +2847,22 @@
     {
       "source": "Банк России",
       "status": "ok",
-      "detail": "19 сообщений"
+      "detail": "21 сообщений"
     },
     {
       "source": "Коммерсантъ",
       "status": "ok",
-      "detail": "4 сообщений"
-    },
-    {
-      "source": "Ведомости",
-      "status": "ok",
-      "detail": "40 сообщений"
-    },
-    {
-      "source": "Финам: облигации",
-      "status": "error",
-      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
+      "detail": "25 сообщений"
     },
     {
       "source": "MarketTwits",
       "status": "ok",
       "detail": "20 сообщений"
+    },
+    {
+      "source": "Финам: облигации",
+      "status": "error",
+      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
       "source": "РБК",
