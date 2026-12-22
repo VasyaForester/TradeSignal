@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:00:53+03:00",
+  "generatedAt": "2026-12-22T16:57:22+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -279,24 +279,11 @@
   "highCouponIssues": [],
   "dividendCalendar": [
     {
-      "secid": "BTBR",
-      "name": "В2В-РТС",
-      "cutoffDate": "2026-12-21",
-      "dividendRub": 9.8,
-      "yieldPct": 7.9,
-      "currency": "RUB",
-      "status": "announced",
-      "source": {
-        "publisher": "Snowball Income",
-        "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
-      }
-    },
-    {
       "secid": "DIAS",
       "name": "Диасофт",
       "cutoffDate": "2026-12-22",
       "dividendRub": 16.0,
-      "yieldPct": 1.35,
+      "yieldPct": 1.36,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -309,7 +296,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 16.41,
+      "yieldPct": 16.72,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -322,7 +309,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 3.01,
+      "yieldPct": 2.93,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -335,7 +322,7 @@
       "name": "ОзонФарм",
       "cutoffDate": "2026-12-29",
       "dividendRub": 0.51,
-      "yieldPct": 1.26,
+      "yieldPct": 1.27,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -348,7 +335,7 @@
       "name": "Европлан",
       "cutoffDate": "2027-01-08",
       "dividendRub": 87.0,
-      "yieldPct": 12.94,
+      "yieldPct": 12.95,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -387,7 +374,7 @@
       "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.86,
+      "yieldPct": 5.89,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -400,7 +387,7 @@
       "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.82,
+      "yieldPct": 5.85,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -413,7 +400,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.04,
+      "yieldPct": 4.09,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -465,7 +452,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 3.1,
+      "yieldPct": 3.14,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -478,7 +465,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.33,
+      "yieldPct": 4.36,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -491,7 +478,7 @@
       "name": "Удмуртнфт",
       "cutoffDate": "2027-01-18",
       "dividendRub": 280.73,
-      "yieldPct": 1.52,
+      "yieldPct": 1.55,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -2793,15 +2780,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 189,
-    "expired": 30,
-    "lowImpact": 148,
-    "unlinked": 11,
+    "fetched": 188,
+    "expired": 17,
+    "lowImpact": 156,
+    "unlinked": 15,
     "duplicatesMerged": 0,
     "signals": 0,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 35,
+    "latencyMs": 49,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2810,17 +2797,17 @@
     {
       "source": "MOEX: облигации",
       "status": "stale",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQOB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQCB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
     },
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 1560 мс"
+      "detail": "10 инструментов · 1694 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 13899 мс"
+      "detail": "10 инструментов · 12585 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2830,12 +2817,12 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "17 отсечек · 977 мс"
+      "detail": "16 отсечек · 1107 мс"
     },
     {
       "source": "Московская биржа",
       "status": "error",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/sitenews.json?iss.meta=off&start=0: <urlopen error timed out>"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/sitenews.json?iss.meta=off&start=0: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificat"
     },
     {
       "source": "Investing.com",
@@ -2843,12 +2830,7 @@
       "detail": "10 сообщений"
     },
     {
-      "source": "Коммерсантъ",
-      "status": "ok",
-      "detail": "36 сообщений"
-    },
-    {
-      "source": "Ведомости",
+      "source": "Финам: компании",
       "status": "ok",
       "detail": "40 сообщений"
     },
@@ -2858,9 +2840,24 @@
       "detail": "25 сообщений"
     },
     {
-      "source": "Финам: компании",
+      "source": "Банк России",
+      "status": "ok",
+      "detail": "19 сообщений"
+    },
+    {
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "4 сообщений"
+    },
+    {
+      "source": "Ведомости",
       "status": "ok",
       "detail": "40 сообщений"
+    },
+    {
+      "source": "Финам: облигации",
+      "status": "error",
+      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
       "source": "MarketTwits",
@@ -2868,14 +2865,9 @@
       "detail": "20 сообщений"
     },
     {
-      "source": "Банк России",
+      "source": "РБК",
       "status": "ok",
-      "detail": "18 сообщений"
-    },
-    {
-      "source": "Финам: облигации",
-      "status": "error",
-      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
+      "detail": "30 сообщений"
     },
     {
       "source": "Роснефть",
@@ -2886,11 +2878,6 @@
       "source": "Газпром",
       "status": "error",
       "detail": "Не удалось загрузить https://www.gazprom.ru/rss/: <urlopen error timed out>"
-    },
-    {
-      "source": "РБК",
-      "status": "error",
-      "detail": "Не удалось загрузить https://rssexport.rbc.ru/rbcnews/news/30/full.rss: The read operation timed out"
     }
   ],
   "disclaimer": "Информация не является индивидуальной инвестиционной рекомендацией. Прогнозы и дивиденды не гарантированы."
