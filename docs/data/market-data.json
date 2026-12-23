@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:25:19+03:00",
+  "generatedAt": "2026-12-23T16:44:25+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -69,7 +69,27 @@
     "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
   },
   "marketPulse": {
-    "catalyst": null,
+    "catalyst": {
+      "ticker": "OZPH",
+      "name": "Озон Фармацевтика",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "«Озон фармацевтика» выплатит дивиденды за девять месяцев",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.6,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 73,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.4,
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423240-ozon-farmatsevtika"
+      }
+    },
     "mover": {
       "ticker": "X5",
       "name": "X5",
@@ -86,7 +106,13 @@
     }
   },
   "sinceLastUpdate": {
-    "newSignals": [],
+    "newSignals": [
+      {
+        "ticker": "OZPH",
+        "title": "«Озон фармацевтика» выплатит дивиденды за девять месяцев",
+        "action": "BUY"
+      }
+    ],
     "confidenceChanges": [],
     "flips": [],
     "enteredTop10": [],
@@ -106,9 +132,39 @@
         "SBER"
       ],
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
+    },
+    {
+      "title": "«Озон фармацевтика» выплатит дивиденды за девять месяцев",
+      "positive": [
+        "OZPH"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
     }
   ],
-  "catalysts": [],
+  "catalysts": [
+    {
+      "ticker": "OZPH",
+      "name": "Озон Фармацевтика",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "«Озон фармацевтика» выплатит дивиденды за девять месяцев",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.6,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 73,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.4,
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423240-ozon-farmatsevtika"
+      }
+    }
+  ],
   "anomalies": [
     {
       "ticker": "X5",
@@ -227,7 +283,43 @@
       "why": "Движение внутри сектора без единого заголовка в срочной ленте."
     }
   ],
-  "urgent": [],
+  "urgent": [
+    {
+      "ticker": "OZPH",
+      "hashtags": [
+        "#ОзонФармацевтика",
+        "#OZPH"
+      ],
+      "action": "BUY",
+      "strength": 66,
+      "sentimentScore": 0.4,
+      "impactEstimatePct": 1.6,
+      "impactConfidence": 73,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "dividend",
+      "eventSeverity": 30,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "«Озон фармацевтика» выплатит дивиденды за девять месяцев",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Wed, 23 Dec 2026 13:02:12 +0300",
+      "expiresAt": "2026-12-25T16:44:06.429321+03:00",
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423240-ozon-farmatsevtika"
+      },
+      "sources": [
+        {
+          "publisher": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/23/1423240-ozon-farmatsevtika"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 60.18
+    }
+  ],
   "scalp": [
     {
       "ticker": "MTSS",
@@ -279,24 +371,11 @@
   "highCouponIssues": [],
   "dividendCalendar": [
     {
-      "secid": "DIAS",
-      "name": "Диасофт",
-      "cutoffDate": "2026-12-22",
-      "dividendRub": 16.0,
-      "yieldPct": 1.39,
-      "currency": "RUB",
-      "status": "announced",
-      "source": {
-        "publisher": "Snowball Income",
-        "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
-      }
-    },
-    {
       "secid": "FIXR",
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 16.66,
+      "yieldPct": 16.53,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -309,9 +388,9 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 2.93,
+      "yieldPct": 2.99,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -348,7 +427,7 @@
       "name": "Светофор Групп",
       "cutoffDate": "2027-01-08",
       "dividendRub": 0.0448,
-      "yieldPct": 0.54,
+      "yieldPct": 0.55,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -400,7 +479,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.17,
+      "yieldPct": 4.16,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -413,7 +492,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.79,
+      "yieldPct": 23.38,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -426,7 +505,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 21.82,
+      "yieldPct": 21.5,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -439,7 +518,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.7,
+      "yieldPct": 3.69,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -452,7 +531,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 3.07,
+      "yieldPct": 3.06,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -465,7 +544,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.25,
+      "yieldPct": 4.17,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -2720,11 +2799,23 @@
       "confidence": 70,
       "return1d": null,
       "hit1d": null
+    },
+    {
+      "id": "OZPH|BUY|озонфармацевтикавыплатитдивидендызадевятьмесяцев",
+      "ticker": "OZPH",
+      "action": "BUY",
+      "eventType": "dividend",
+      "emittedAt": "Wed, 23 Dec 2026 13:02:12 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.6,
+      "confidence": 73,
+      "return1d": null,
+      "hit1d": null
     }
   ],
   "signalPerformance": {
     "n": 28,
-    "pending": 85,
+    "pending": 86,
     "hitRate": 0.357,
     "avgReturn": -0.43,
     "highConfidenceHitRate": 0.545,
@@ -2780,15 +2871,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 211,
-    "expired": 17,
-    "lowImpact": 170,
-    "unlinked": 24,
+    "fetched": 197,
+    "expired": 18,
+    "lowImpact": 162,
+    "unlinked": 16,
     "duplicatesMerged": 0,
-    "signals": 0,
+    "signals": 1,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 62,
+    "latencyMs": 49,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2797,17 +2888,17 @@
     {
       "source": "MOEX: облигации",
       "status": "stale",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQCB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQOB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
     },
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 2059 мс"
+      "detail": "10 инструментов · 2921 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 13643 мс"
+      "detail": "10 инструментов · 9765 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2817,7 +2908,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "16 отсечек · 1410 мс"
+      "detail": "15 отсечек · 1995 мс"
     },
     {
       "source": "Московская биржа",
@@ -2840,19 +2931,19 @@
       "detail": "40 сообщений"
     },
     {
+      "source": "Банк России",
+      "status": "ok",
+      "detail": "23 сообщений"
+    },
+    {
       "source": "Интерфакс",
       "status": "ok",
       "detail": "25 сообщений"
     },
     {
-      "source": "Банк России",
-      "status": "ok",
-      "detail": "21 сообщений"
-    },
-    {
       "source": "Коммерсантъ",
       "status": "ok",
-      "detail": "25 сообщений"
+      "detail": "9 сообщений"
     },
     {
       "source": "MarketTwits",
