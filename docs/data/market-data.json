@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:58:20+03:00",
+  "generatedAt": "2026-12-24T03:19:46+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -2767,15 +2767,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 184,
-    "expired": 18,
-    "lowImpact": 149,
-    "unlinked": 17,
+    "fetched": 227,
+    "expired": 19,
+    "lowImpact": 186,
+    "unlinked": 22,
     "duplicatesMerged": 0,
     "signals": 0,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 46,
+    "latencyMs": 41,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2789,12 +2789,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 1957 мс"
+      "detail": "10 инструментов · 2114 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 11342 мс"
+      "detail": "10 инструментов · 11572 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2804,7 +2804,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "15 отсечек · 1704 мс"
+      "detail": "15 отсечек · 1262 мс"
     },
     {
       "source": "Московская биржа",
@@ -2817,21 +2817,6 @@
       "detail": "10 сообщений"
     },
     {
-      "source": "Коммерсантъ",
-      "status": "ok",
-      "detail": "26 сообщений"
-    },
-    {
-      "source": "Банк России",
-      "status": "ok",
-      "detail": "23 сообщений"
-    },
-    {
-      "source": "Ведомости",
-      "status": "ok",
-      "detail": "40 сообщений"
-    },
-    {
       "source": "Интерфакс",
       "status": "ok",
       "detail": "25 сообщений"
@@ -2842,14 +2827,34 @@
       "detail": "40 сообщений"
     },
     {
+      "source": "Ведомости",
+      "status": "ok",
+      "detail": "40 сообщений"
+    },
+    {
+      "source": "Банк России",
+      "status": "ok",
+      "detail": "23 сообщений"
+    },
+    {
       "source": "MarketTwits",
       "status": "ok",
       "detail": "20 сообщений"
     },
     {
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "39 сообщений"
+    },
+    {
       "source": "Финам: облигации",
       "status": "error",
       "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "РБК",
+      "status": "ok",
+      "detail": "30 сообщений"
     },
     {
       "source": "Роснефть",
@@ -2860,11 +2865,6 @@
       "source": "Газпром",
       "status": "error",
       "detail": "Не удалось загрузить https://www.gazprom.ru/rss/: <urlopen error timed out>"
-    },
-    {
-      "source": "РБК",
-      "status": "error",
-      "detail": "Не удалось загрузить https://rssexport.rbc.ru/rbcnews/news/30/full.rss: The read operation timed out"
     }
   ],
   "disclaimer": "Информация не является индивидуальной инвестиционной рекомендацией. Прогнозы и дивиденды не гарантированы."
