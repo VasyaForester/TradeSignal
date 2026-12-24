@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:49:01+03:00",
+  "generatedAt": "2026-12-24T22:58:57+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -69,7 +69,27 @@
     "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
   },
   "marketPulse": {
-    "catalyst": null,
+    "catalyst": {
+      "ticker": "LKOH",
+      "name": "Лукойл",
+      "action": "BUY",
+      "eventType": "buyback",
+      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 2.0,
+      "marketReactionPct": 0.0,
+      "gapPct": 2.0,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 78,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.9,
+      "source": {
+        "publisher": "Коммерсантъ",
+        "url": "https://www.kommersant.ru/doc/9207301"
+      }
+    },
     "mover": {
       "ticker": "X5",
       "name": "X5",
@@ -86,7 +106,33 @@
     }
   },
   "sinceLastUpdate": {
-    "newSignals": [],
+    "newSignals": [
+      {
+        "ticker": "LKOH",
+        "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
+        "action": "BUY"
+      },
+      {
+        "ticker": "GAZP",
+        "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
+        "action": "BUY"
+      },
+      {
+        "ticker": "GAZP",
+        "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
+        "action": "BUY"
+      },
+      {
+        "ticker": "GAZP",
+        "title": "«Газпром» поставит в Китай рекордные 39,5 млрд кубометров газа в 2026 году",
+        "action": "BUY"
+      },
+      {
+        "ticker": "GAZP",
+        "title": "«Газпром» в 2026 году поставит газ в Китай в рекордном объеме",
+        "action": "BUY"
+      }
+    ],
     "confidenceChanges": [],
     "flips": [],
     "enteredTop10": [],
@@ -106,9 +152,139 @@
         "SBER"
       ],
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
+    },
+    {
+      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
+      "positive": [
+        "LKOH"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
+    },
+    {
+      "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
+      "positive": [
+        "GAZP"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
+    },
+    {
+      "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
+      "positive": [
+        "GAZP"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
     }
   ],
-  "catalysts": [],
+  "catalysts": [
+    {
+      "ticker": "LKOH",
+      "name": "Лукойл",
+      "action": "BUY",
+      "eventType": "buyback",
+      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 2.0,
+      "marketReactionPct": 0.0,
+      "gapPct": 2.0,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 78,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.9,
+      "source": {
+        "publisher": "Коммерсантъ",
+        "url": "https://www.kommersant.ru/doc/9207301"
+      }
+    },
+    {
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "action": "BUY",
+      "eventType": "other",
+      "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.4,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.4,
+      "reaction": "confirmed",
+      "horizon": "1–3 дня",
+      "confidence": 71,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.1,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/gazprom-dosrochno-vyvel-na-proektnuyu-moshchnost-kaliningradskoe-pkhg-20261224-1801/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    },
+    {
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "action": "BUY",
+      "eventType": "other",
+      "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.4,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.4,
+      "reaction": "confirmed",
+      "horizon": "1–3 дня",
+      "confidence": 71,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.1,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/obem-postavok-gazproma-v-rossii-v-2026-godu-budet-rekordnym-bolee-390-mlrd-kubometrov-20261224-1755/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    },
+    {
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "action": "BUY",
+      "eventType": "other",
+      "title": "«Газпром» поставит в Китай рекордные 39,5 млрд кубометров газа в 2026 году",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.4,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.4,
+      "reaction": "confirmed",
+      "horizon": "1–3 дня",
+      "confidence": 71,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.1,
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/business/news/2026/12/24/1423715-gazprom-postavit"
+      }
+    },
+    {
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "action": "BUY",
+      "eventType": "other",
+      "title": "«Газпром» в 2026 году поставит газ в Китай в рекордном объеме",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.4,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.4,
+      "reaction": "confirmed",
+      "horizon": "1–3 дня",
+      "confidence": 71,
+      "sourceQuality": 0.5,
+      "official": false,
+      "strength": 4.1,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/gazprom-v-2026-godu-postavit-gaz-v-kitay-v-rekordnom-obeme-20261224-1652/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    }
+  ],
   "anomalies": [
     {
       "ticker": "X5",
@@ -227,7 +403,183 @@
       "why": "Движение внутри сектора без единого заголовка в срочной ленте."
     }
   ],
-  "urgent": [],
+  "urgent": [
+    {
+      "ticker": "LKOH",
+      "hashtags": [
+        "#Лукойл",
+        "#LKOH"
+      ],
+      "action": "BUY",
+      "strength": 72,
+      "sentimentScore": 0.53,
+      "impactEstimatePct": 2.0,
+      "impactConfidence": 78,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "buyback",
+      "eventSeverity": 40,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Thu, 24 Dec 2026 17:53:29 +0300",
+      "expiresAt": "2026-12-26T22:58:35.773070+03:00",
+      "source": {
+        "publisher": "Коммерсантъ",
+        "url": "https://www.kommersant.ru/doc/9207301"
+      },
+      "sources": [
+        {
+          "publisher": "Коммерсантъ",
+          "url": "https://www.kommersant.ru/doc/9207301"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 59.59
+    },
+    {
+      "ticker": "GAZP",
+      "hashtags": [
+        "#Газпром",
+        "#GAZP"
+      ],
+      "action": "BUY",
+      "strength": 64,
+      "sentimentScore": 0.36,
+      "impactEstimatePct": 1.4,
+      "impactConfidence": 71,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "other",
+      "eventSeverity": 20,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Thu, 24 Dec 2026 18:01:49 +0300",
+      "expiresAt": "2026-12-26T22:58:35.741774+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/gazprom-dosrochno-vyvel-na-proektnuyu-moshchnost-kaliningradskoe-pkhg-20261224-1801/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/gazprom-dosrochno-vyvel-na-proektnuyu-moshchnost-kaliningradskoe-pkhg-20261224-1801/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 52.5
+    },
+    {
+      "ticker": "GAZP",
+      "hashtags": [
+        "#Газпром",
+        "#GAZP"
+      ],
+      "action": "BUY",
+      "strength": 64,
+      "sentimentScore": 0.36,
+      "impactEstimatePct": 1.4,
+      "impactConfidence": 71,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "other",
+      "eventSeverity": 20,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Thu, 24 Dec 2026 17:55:54 +0300",
+      "expiresAt": "2026-12-26T22:58:35.743361+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/obem-postavok-gazproma-v-rossii-v-2026-godu-budet-rekordnym-bolee-390-mlrd-kubometrov-20261224-1755/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/obem-postavok-gazproma-v-rossii-v-2026-godu-budet-rekordnym-bolee-390-mlrd-kubometrov-20261224-1755/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 52.5
+    },
+    {
+      "ticker": "GAZP",
+      "hashtags": [
+        "#Газпром",
+        "#GAZP"
+      ],
+      "action": "BUY",
+      "strength": 64,
+      "sentimentScore": 0.36,
+      "impactEstimatePct": 1.4,
+      "impactConfidence": 71,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "other",
+      "eventSeverity": 20,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "«Газпром» поставит в Китай рекордные 39,5 млрд кубометров газа в 2026 году",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Thu, 24 Dec 2026 17:07:11 +0300",
+      "expiresAt": "2026-12-26T22:58:35.752483+03:00",
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/business/news/2026/12/24/1423715-gazprom-postavit"
+      },
+      "sources": [
+        {
+          "publisher": "Ведомости",
+          "url": "https://www.vedomosti.ru/business/news/2026/12/24/1423715-gazprom-postavit"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 52.5
+    },
+    {
+      "ticker": "GAZP",
+      "hashtags": [
+        "#Газпром",
+        "#GAZP"
+      ],
+      "action": "BUY",
+      "strength": 64,
+      "sentimentScore": 0.36,
+      "impactEstimatePct": 1.4,
+      "impactConfidence": 71,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "other",
+      "eventSeverity": 20,
+      "noveltyScore": 1.0,
+      "sourceQuality": 0.5,
+      "marketReaction": null,
+      "title": "«Газпром» в 2026 году поставит газ в Китай в рекордном объеме",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Thu, 24 Dec 2026 16:46:31 +0300",
+      "expiresAt": "2026-12-26T22:58:35.746007+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/gazprom-v-2026-godu-postavit-gaz-v-kitay-v-rekordnom-obeme-20261224-1652/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/gazprom-v-2026-godu-postavit-gaz-v-kitay-v-rekordnom-obeme-20261224-1652/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 1,
+      "signalScore": 52.5
+    }
+  ],
   "scalp": [
     {
       "ticker": "MTSS",
@@ -283,7 +635,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 16.65,
+      "yieldPct": 16.71,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -296,7 +648,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 2.98,
+      "yieldPct": 2.97,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -322,7 +674,7 @@
       "name": "Европлан",
       "cutoffDate": "2027-01-08",
       "dividendRub": 87.0,
-      "yieldPct": 12.92,
+      "yieldPct": 12.96,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -357,11 +709,11 @@
       }
     },
     {
-      "secid": "TATNP",
-      "name": "Татнефть ап 3 вып.",
+      "secid": "TATN",
+      "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.72,
+      "yieldPct": 5.66,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -370,11 +722,11 @@
       }
     },
     {
-      "secid": "TATN",
-      "name": "Татнефть",
+      "secid": "TATNP",
+      "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.69,
+      "yieldPct": 5.66,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -400,7 +752,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 23.84,
+      "yieldPct": 23.34,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -413,7 +765,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.02,
+      "yieldPct": 22.22,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -426,7 +778,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.56,
+      "yieldPct": 3.59,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -439,7 +791,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 3.0,
+      "yieldPct": 3.02,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -452,7 +804,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.16,
+      "yieldPct": 4.14,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -465,7 +817,7 @@
       "name": "Удмуртнфт",
       "cutoffDate": "2027-01-18",
       "dividendRub": 280.73,
-      "yieldPct": 1.48,
+      "yieldPct": 1.55,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -2707,11 +3059,71 @@
       "confidence": 70,
       "return1d": null,
       "hit1d": null
+    },
+    {
+      "id": "LKOH|BUY|перевалкасобственниковутаганрогскогозерновоготерминалапоявилисьновыесовладельцы",
+      "ticker": "LKOH",
+      "action": "BUY",
+      "eventType": "buyback",
+      "emittedAt": "Thu, 24 Dec 2026 17:53:29 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 2.0,
+      "confidence": 78,
+      "return1d": null,
+      "hit1d": null
+    },
+    {
+      "id": "GAZP|BUY|газпромдосрочновывелнапроектнуюмощностькалининградскоепхг",
+      "ticker": "GAZP",
+      "action": "BUY",
+      "eventType": "other",
+      "emittedAt": "Thu, 24 Dec 2026 18:01:49 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.4,
+      "confidence": 71,
+      "return1d": null,
+      "hit1d": null
+    },
+    {
+      "id": "GAZP|BUY|объемпоставокгазпромавроссиив2026годубудетрекорднымболее390млрдкубометров",
+      "ticker": "GAZP",
+      "action": "BUY",
+      "eventType": "other",
+      "emittedAt": "Thu, 24 Dec 2026 17:55:54 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.4,
+      "confidence": 71,
+      "return1d": null,
+      "hit1d": null
+    },
+    {
+      "id": "GAZP|BUY|газпромпоставитвкитайрекордные395млрдкубометровгазав2026году",
+      "ticker": "GAZP",
+      "action": "BUY",
+      "eventType": "other",
+      "emittedAt": "Thu, 24 Dec 2026 17:07:11 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.4,
+      "confidence": 71,
+      "return1d": null,
+      "hit1d": null
+    },
+    {
+      "id": "GAZP|BUY|газпромв2026годупоставитгазвкитайврекордномобъеме",
+      "ticker": "GAZP",
+      "action": "BUY",
+      "eventType": "other",
+      "emittedAt": "Thu, 24 Dec 2026 16:46:31 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.4,
+      "confidence": 71,
+      "return1d": null,
+      "hit1d": null
     }
   ],
   "signalPerformance": {
     "n": 28,
-    "pending": 85,
+    "pending": 90,
     "hitRate": 0.357,
     "avgReturn": -0.43,
     "highConfidenceHitRate": 0.545,
@@ -2767,15 +3179,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 194,
+    "fetched": 209,
     "expired": 21,
-    "lowImpact": 156,
+    "lowImpact": 166,
     "unlinked": 17,
     "duplicatesMerged": 0,
-    "signals": 0,
+    "signals": 5,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 44,
+    "latencyMs": 76,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2789,12 +3201,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 1858 мс"
+      "detail": "10 инструментов · 2034 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 13573 мс"
+      "detail": "10 инструментов · 14387 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2804,12 +3216,12 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "15 отсечек · 1137 мс"
+      "detail": "15 отсечек · 1396 мс"
     },
     {
       "source": "Московская биржа",
       "status": "error",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/sitenews.json?iss.meta=off&start=0: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificat"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/sitenews.json?iss.meta=off&start=0: <urlopen error timed out>"
     },
     {
       "source": "Investing.com",
@@ -2817,14 +3229,24 @@
       "detail": "10 сообщений"
     },
     {
+      "source": "Финам: компании",
+      "status": "ok",
+      "detail": "40 сообщений"
+    },
+    {
       "source": "Ведомости",
       "status": "ok",
       "detail": "40 сообщений"
     },
     {
-      "source": "Финам: компании",
+      "source": "Банк России",
       "status": "ok",
-      "detail": "40 сообщений"
+      "detail": "23 сообщений"
+    },
+    {
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "21 сообщений"
     },
     {
       "source": "Интерфакс",
@@ -2837,24 +3259,14 @@
       "detail": "20 сообщений"
     },
     {
-      "source": "Коммерсантъ",
-      "status": "ok",
-      "detail": "6 сообщений"
-    },
-    {
-      "source": "Банк России",
-      "status": "ok",
-      "detail": "23 сообщений"
+      "source": "Финам: облигации",
+      "status": "error",
+      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
       "source": "РБК",
       "status": "ok",
       "detail": "30 сообщений"
-    },
-    {
-      "source": "Финам: облигации",
-      "status": "error",
-      "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
       "source": "Роснефть",
