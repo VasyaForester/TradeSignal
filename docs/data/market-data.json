@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:13:45+03:00",
+  "generatedAt": "2026-12-25T16:42:36+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -31,10 +31,10 @@
     "value": 2272.61,
     "dayChange": 0.21,
     "stance": "боковик",
-    "horizon": "краткосрочно",
+    "horizon": "не только сессия",
     "longVerdict": "точечно",
-    "why": "Медиана вселенной -0.1% при индексе +0.2%. Ключевая ставка 14.0% по-прежнему давит на оценку акций.",
-    "outlook": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX.",
+    "why": "Медиана вселенной -0.1% при индексе +0.2%. В ленте есть тяжелый негатив (Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"). Ключевая ставка 14.0% по-прежнему давит на оценку акций.",
+    "outlook": "Это уже не чистый внутридневной шум: негатив или глубокая просадка могут держаться дольше одной сессии. Долгосрочный тренд по одному дню не переписываем.",
     "longAdvice": "Рынок без явного дневного тренда. Длинные — только в отдельных бумагах, не в индексе целиком: X5, SBER, HEAD.",
     "longTickers": [
       {
@@ -66,28 +66,28 @@
     "avoid": [
       "ставки на широкий тренд дня"
     ],
-    "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
+    "note": "Это уже не чистый внутридневной шум: негатив или глубокая просадка могут держаться дольше одной сессии. Долгосрочный тренд по одному дню не переписываем."
   },
   "marketPulse": {
     "catalyst": {
-      "ticker": "LKOH",
-      "name": "Лукойл",
-      "action": "BUY",
-      "eventType": "buyback",
-      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 2.0,
+      "ticker": "EUTR",
+      "name": "ЕвроТранс",
+      "action": "SELL",
+      "eventType": "trading_halt",
+      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
+      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
+      "expectedImpactPct": -1.9,
       "marketReactionPct": 0.0,
-      "gapPct": 2.0,
+      "gapPct": -1.9,
       "reaction": "confirmed",
-      "horizon": "1–5 дней",
-      "confidence": 78,
+      "horizon": "внутри дня",
+      "confidence": 76,
       "sourceQuality": 0.5,
       "official": false,
-      "strength": 4.9,
+      "strength": 4.8,
       "source": {
-        "publisher": "Коммерсантъ",
-        "url": "https://www.kommersant.ru/doc/9207301"
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       }
     },
     "mover": {
@@ -108,9 +108,9 @@
   "sinceLastUpdate": {
     "newSignals": [
       {
-        "ticker": "LKOH",
-        "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
-        "action": "BUY"
+        "ticker": "EUTR",
+        "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
+        "action": "SELL"
       },
       {
         "ticker": "GAZP",
@@ -149,11 +149,11 @@
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
     },
     {
-      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
-      "positive": [
-        "LKOH"
+      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
+      "positive": [],
+      "negative": [
+        "EUTR"
       ],
-      "negative": [],
       "note": "Цепочка: новость → эмитент → сектор."
     },
     {
@@ -175,24 +175,24 @@
   ],
   "catalysts": [
     {
-      "ticker": "LKOH",
-      "name": "Лукойл",
-      "action": "BUY",
-      "eventType": "buyback",
-      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 2.0,
+      "ticker": "EUTR",
+      "name": "ЕвроТранс",
+      "action": "SELL",
+      "eventType": "trading_halt",
+      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
+      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
+      "expectedImpactPct": -1.9,
       "marketReactionPct": 0.0,
-      "gapPct": 2.0,
+      "gapPct": -1.9,
       "reaction": "confirmed",
-      "horizon": "1–5 дней",
-      "confidence": 78,
+      "horizon": "внутри дня",
+      "confidence": 76,
       "sourceQuality": 0.5,
       "official": false,
-      "strength": 4.9,
+      "strength": 4.8,
       "source": {
-        "publisher": "Коммерсантъ",
-        "url": "https://www.kommersant.ru/doc/9207301"
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       }
     },
     {
@@ -379,39 +379,39 @@
   ],
   "urgent": [
     {
-      "ticker": "LKOH",
+      "ticker": "EUTR",
       "hashtags": [
-        "#Лукойл",
-        "#LKOH"
+        "#ЕвроТранс",
+        "#EUTR"
       ],
-      "action": "BUY",
-      "strength": 72,
-      "sentimentScore": 0.53,
-      "impactEstimatePct": 2.0,
-      "impactConfidence": 78,
+      "action": "SELL",
+      "strength": 70,
+      "sentimentScore": -0.49,
+      "impactEstimatePct": -1.9,
+      "impactConfidence": 76,
       "entityConfidence": 90,
       "impactModel": "rules-v1",
-      "eventType": "buyback",
-      "eventSeverity": 40,
+      "eventType": "trading_halt",
+      "eventSeverity": 75,
       "noveltyScore": 1.0,
       "sourceQuality": 0.5,
       "marketReaction": null,
-      "title": "Перевалка собственников // У Таганрогского зернового терминала появились новые совладельцы",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "publishedAt": "Thu, 24 Dec 2026 17:53:29 +0300",
-      "expiresAt": "2026-12-27T03:13:22.581698+03:00",
+      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
+      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
+      "publishedAt": "Fri, 25 Dec 2026 09:16:29 +0300",
+      "expiresAt": "2026-12-27T16:42:08.239279+03:00",
       "source": {
-        "publisher": "Коммерсантъ",
-        "url": "https://www.kommersant.ru/doc/9207301"
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
       },
       "sources": [
         {
-          "publisher": "Коммерсантъ",
-          "url": "https://www.kommersant.ru/doc/9207301"
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
         }
       ],
       "sourceCount": 1,
-      "signalScore": 59.59
+      "signalScore": 74.08
     },
     {
       "ticker": "GAZP",
@@ -434,7 +434,7 @@
       "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
       "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
       "publishedAt": "Thu, 24 Dec 2026 18:01:49 +0300",
-      "expiresAt": "2026-12-27T03:13:22.543611+03:00",
+      "expiresAt": "2026-12-27T16:42:08.245393+03:00",
       "source": {
         "publisher": "Финам: компании",
         "url": "https://www.finam.ru/publications/item/gazprom-dosrochno-vyvel-na-proektnuyu-moshchnost-kaliningradskoe-pkhg-20261224-1801/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
@@ -469,7 +469,7 @@
       "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
       "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
       "publishedAt": "Thu, 24 Dec 2026 17:55:54 +0300",
-      "expiresAt": "2026-12-27T03:13:22.545182+03:00",
+      "expiresAt": "2026-12-27T16:42:08.246639+03:00",
       "source": {
         "publisher": "Финам: компании",
         "url": "https://www.finam.ru/publications/item/obem-postavok-gazproma-v-rossii-v-2026-godu-budet-rekordnym-bolee-390-mlrd-kubometrov-20261224-1755/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
@@ -504,7 +504,7 @@
       "title": "«Газпром» в 2026 году поставит газ в Китай в рекордном объеме",
       "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
       "publishedAt": "Thu, 24 Dec 2026 16:46:31 +0300",
-      "expiresAt": "2026-12-27T03:13:22.547798+03:00",
+      "expiresAt": "2026-12-27T16:42:08.248885+03:00",
       "source": {
         "publisher": "Финам: компании",
         "url": "https://www.finam.ru/publications/item/gazprom-v-2026-godu-postavit-gaz-v-kitay-v-rekordnom-obeme-20261224-1652/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
@@ -574,7 +574,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 16.71,
+      "yieldPct": 16.79,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -587,7 +587,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 2.97,
+      "yieldPct": 3.0,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -613,7 +613,7 @@
       "name": "Европлан",
       "cutoffDate": "2027-01-08",
       "dividendRub": 87.0,
-      "yieldPct": 12.96,
+      "yieldPct": 12.97,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -652,7 +652,7 @@
       "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.66,
+      "yieldPct": 5.63,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -665,7 +665,7 @@
       "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.66,
+      "yieldPct": 5.63,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -678,7 +678,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.03,
+      "yieldPct": 4.05,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -691,7 +691,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 23.34,
+      "yieldPct": 23.1,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -704,7 +704,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.22,
+      "yieldPct": 21.5,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -730,7 +730,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 3.02,
+      "yieldPct": 3.03,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -743,7 +743,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.14,
+      "yieldPct": 4.15,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -756,7 +756,7 @@
       "name": "Удмуртнфт",
       "cutoffDate": "2027-01-18",
       "dividendRub": 280.73,
-      "yieldPct": 1.55,
+      "yieldPct": 1.5,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -3000,14 +3000,14 @@
       "hit1d": null
     },
     {
-      "id": "LKOH|BUY|перевалкасобственниковутаганрогскогозерновоготерминалапоявилисьновыесовладельцы",
-      "ticker": "LKOH",
-      "action": "BUY",
-      "eventType": "buyback",
-      "emittedAt": "Thu, 24 Dec 2026 17:53:29 +0300",
+      "id": "EUTR|SELL|мосбиржапроводитдискретныйаукционпоакциямевротранса",
+      "ticker": "EUTR",
+      "action": "SELL",
+      "eventType": "trading_halt",
+      "emittedAt": "Fri, 25 Dec 2026 09:16:29 +0300",
       "priceAtEmit": 0.0,
-      "expectedImpactPct": 2.0,
-      "confidence": 78,
+      "expectedImpactPct": -1.9,
+      "confidence": 76,
       "return1d": null,
       "hit1d": null
     },
@@ -3106,15 +3106,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 228,
-    "expired": 22,
-    "lowImpact": 180,
-    "unlinked": 22,
+    "fetched": 195,
+    "expired": 23,
+    "lowImpact": 151,
+    "unlinked": 17,
     "duplicatesMerged": 0,
     "signals": 4,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 87,
+    "latencyMs": 61,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -3128,12 +3128,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 2529 мс"
+      "detail": "10 инструментов · 2279 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 14325 мс"
+      "detail": "10 инструментов · 13334 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -3143,7 +3143,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "15 отсечек · 1666 мс"
+      "detail": "15 отсечек · 1272 мс"
     },
     {
       "source": "Московская биржа",
@@ -3166,17 +3166,12 @@
       "detail": "40 сообщений"
     },
     {
-      "source": "Ведомости",
-      "status": "ok",
-      "detail": "40 сообщений"
-    },
-    {
       "source": "Банк России",
       "status": "ok",
       "detail": "23 сообщений"
     },
     {
-      "source": "Коммерсантъ",
+      "source": "Ведомости",
       "status": "ok",
       "detail": "40 сообщений"
     },
@@ -3184,6 +3179,11 @@
       "source": "MarketTwits",
       "status": "ok",
       "detail": "20 сообщений"
+    },
+    {
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "7 сообщений"
     },
     {
       "source": "Финам: облигации",
