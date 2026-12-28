@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:58:43+03:00",
+  "generatedAt": "2026-12-28T19:33:04+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -31,10 +31,10 @@
     "value": 2272.61,
     "dayChange": 0.21,
     "stance": "боковик",
-    "horizon": "не только сессия",
+    "horizon": "краткосрочно",
     "longVerdict": "точечно",
-    "why": "Медиана вселенной -0.1% при индексе +0.2%. В ленте есть тяжелый негатив (Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"). Ключевая ставка 14.0% по-прежнему давит на оценку акций.",
-    "outlook": "Это уже не чистый внутридневной шум: негатив или глубокая просадка могут держаться дольше одной сессии. Долгосрочный тренд по одному дню не переписываем.",
+    "why": "Медиана вселенной -0.1% при индексе +0.2%. Ключевая ставка 14.0% по-прежнему давит на оценку акций.",
+    "outlook": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX.",
     "longAdvice": "Рынок без явного дневного тренда. Длинные — только в отдельных бумагах, не в индексе целиком: X5, SBER, HEAD.",
     "longTickers": [
       {
@@ -66,30 +66,10 @@
     "avoid": [
       "ставки на широкий тренд дня"
     ],
-    "note": "Это уже не чистый внутридневной шум: негатив или глубокая просадка могут держаться дольше одной сессии. Долгосрочный тренд по одному дню не переписываем."
+    "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
   },
   "marketPulse": {
-    "catalyst": {
-      "ticker": "EUTR",
-      "name": "ЕвроТранс",
-      "action": "SELL",
-      "eventType": "trading_halt",
-      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
-      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
-      "expectedImpactPct": -1.9,
-      "marketReactionPct": 0.0,
-      "gapPct": -1.9,
-      "reaction": "confirmed",
-      "horizon": "внутри дня",
-      "confidence": 76,
-      "sourceQuality": 0.5,
-      "official": false,
-      "strength": 4.8,
-      "source": {
-        "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-      }
-    },
+    "catalyst": null,
     "mover": {
       "ticker": "X5",
       "name": "X5",
@@ -106,28 +86,7 @@
     }
   },
   "sinceLastUpdate": {
-    "newSignals": [
-      {
-        "ticker": "EUTR",
-        "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
-        "action": "SELL"
-      },
-      {
-        "ticker": "ROSN",
-        "title": "❗️🇷🇺#ROSN #дивиденд акционеры РОСНЕФТИ одобрили дивиденды 9м 2026г 9.44 РУБ/АКЦ отсечка - 12 января",
-        "action": "BUY"
-      },
-      {
-        "ticker": "GAZP",
-        "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
-        "action": "BUY"
-      },
-      {
-        "ticker": "GAZP",
-        "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
-        "action": "BUY"
-      }
-    ],
+    "newSignals": [],
     "confidenceChanges": [],
     "flips": [],
     "enteredTop10": [],
@@ -147,118 +106,9 @@
         "SBER"
       ],
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
-    },
-    {
-      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
-      "positive": [],
-      "negative": [
-        "EUTR"
-      ],
-      "note": "Цепочка: новость → эмитент → сектор."
-    },
-    {
-      "title": "❗️🇷🇺#ROSN #дивиденд акционеры РОСНЕФТИ одобрили дивиденды 9м 2026г 9.44 РУБ/АКЦ отсечка - 12 января",
-      "positive": [
-        "ROSN"
-      ],
-      "negative": [],
-      "note": "Цепочка: новость → эмитент → сектор."
-    },
-    {
-      "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
-      "positive": [
-        "GAZP"
-      ],
-      "negative": [],
-      "note": "Цепочка: новость → эмитент → сектор."
     }
   ],
-  "catalysts": [
-    {
-      "ticker": "EUTR",
-      "name": "ЕвроТранс",
-      "action": "SELL",
-      "eventType": "trading_halt",
-      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
-      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
-      "expectedImpactPct": -1.9,
-      "marketReactionPct": 0.0,
-      "gapPct": -1.9,
-      "reaction": "confirmed",
-      "horizon": "внутри дня",
-      "confidence": 76,
-      "sourceQuality": 0.5,
-      "official": false,
-      "strength": 4.8,
-      "source": {
-        "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-      }
-    },
-    {
-      "ticker": "ROSN",
-      "name": "Роснефть",
-      "action": "BUY",
-      "eventType": "dividend",
-      "title": "❗️🇷🇺#ROSN #дивиденд акционеры РОСНЕФТИ одобрили дивиденды 9м 2026г 9.44 РУБ/АКЦ отсечка - 12 января",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 1.6,
-      "marketReactionPct": 0.0,
-      "gapPct": 1.6,
-      "reaction": "confirmed",
-      "horizon": "1–5 дней",
-      "confidence": 72,
-      "sourceQuality": 0.25,
-      "official": false,
-      "strength": 4.3,
-      "source": {
-        "publisher": "MarketTwits",
-        "url": "https://t.me/markettwits/398458"
-      }
-    },
-    {
-      "ticker": "GAZP",
-      "name": "Газпром",
-      "action": "BUY",
-      "eventType": "other",
-      "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 1.4,
-      "marketReactionPct": 0.0,
-      "gapPct": 1.4,
-      "reaction": "confirmed",
-      "horizon": "1–3 дня",
-      "confidence": 71,
-      "sourceQuality": 0.5,
-      "official": false,
-      "strength": 4.1,
-      "source": {
-        "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/gazprom-dosrochno-vyvel-na-proektnuyu-moshchnost-kaliningradskoe-pkhg-20261224-1801/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-      }
-    },
-    {
-      "ticker": "GAZP",
-      "name": "Газпром",
-      "action": "BUY",
-      "eventType": "other",
-      "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "expectedImpactPct": 1.4,
-      "marketReactionPct": 0.0,
-      "gapPct": 1.4,
-      "reaction": "confirmed",
-      "horizon": "1–3 дня",
-      "confidence": 71,
-      "sourceQuality": 0.5,
-      "official": false,
-      "strength": 4.1,
-      "source": {
-        "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/obem-postavok-gazproma-v-rossii-v-2026-godu-budet-rekordnym-bolee-390-mlrd-kubometrov-20261224-1755/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-      }
-    }
-  ],
+  "catalysts": [],
   "anomalies": [
     {
       "ticker": "X5",
@@ -377,148 +227,7 @@
       "why": "Движение внутри сектора без единого заголовка в срочной ленте."
     }
   ],
-  "urgent": [
-    {
-      "ticker": "EUTR",
-      "hashtags": [
-        "#ЕвроТранс",
-        "#EUTR"
-      ],
-      "action": "SELL",
-      "strength": 70,
-      "sentimentScore": -0.49,
-      "impactEstimatePct": -1.9,
-      "impactConfidence": 76,
-      "entityConfidence": 90,
-      "impactModel": "rules-v1",
-      "eventType": "trading_halt",
-      "eventSeverity": 75,
-      "noveltyScore": 1.0,
-      "sourceQuality": 0.5,
-      "marketReaction": null,
-      "title": "Мосбиржа проводит дискретный аукцион по акциям \"ЕвроТранса\"",
-      "summary": "Негативное событие: сначала проверьте позицию и первоисточник.",
-      "publishedAt": "Fri, 25 Dec 2026 09:16:29 +0300",
-      "expiresAt": "2026-12-28T02:58:24.057277+03:00",
-      "source": {
-        "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-      },
-      "sources": [
-        {
-          "publisher": "Финам: компании",
-          "url": "https://www.finam.ru/publications/item/mosbirzha-provodit-diskretnyy-auktsion-po-aktsiyam-evrotransa-20261225-0919/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-        }
-      ],
-      "sourceCount": 1,
-      "signalScore": 74.08
-    },
-    {
-      "ticker": "ROSN",
-      "hashtags": [
-        "#Роснефть",
-        "#ROSN"
-      ],
-      "action": "BUY",
-      "strength": 66,
-      "sentimentScore": 0.4,
-      "impactEstimatePct": 1.6,
-      "impactConfidence": 72,
-      "entityConfidence": 98,
-      "impactModel": "rules-v1",
-      "eventType": "dividend",
-      "eventSeverity": 30,
-      "noveltyScore": 1.0,
-      "sourceQuality": 0.25,
-      "marketReaction": null,
-      "title": "❗️🇷🇺#ROSN #дивиденд акционеры РОСНЕФТИ одобрили дивиденды 9м 2026г 9.44 РУБ/АКЦ отсечка - 12 января",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "publishedAt": "2026-12-25T19:14:05+00:00",
-      "expiresAt": "2026-12-28T02:58:24.077157+03:00",
-      "source": {
-        "publisher": "MarketTwits",
-        "url": "https://t.me/markettwits/398458"
-      },
-      "sources": [
-        {
-          "publisher": "MarketTwits",
-          "url": "https://t.me/markettwits/398458"
-        }
-      ],
-      "sourceCount": 1,
-      "signalScore": 60.2
-    },
-    {
-      "ticker": "GAZP",
-      "hashtags": [
-        "#Газпром",
-        "#GAZP"
-      ],
-      "action": "BUY",
-      "strength": 64,
-      "sentimentScore": 0.36,
-      "impactEstimatePct": 1.4,
-      "impactConfidence": 71,
-      "entityConfidence": 90,
-      "impactModel": "rules-v1",
-      "eventType": "other",
-      "eventSeverity": 20,
-      "noveltyScore": 1.0,
-      "sourceQuality": 0.5,
-      "marketReaction": null,
-      "title": "«Газпром» досрочно вывел на проектную мощность Калининградское ПХГ",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "publishedAt": "Thu, 24 Dec 2026 18:01:49 +0300",
-      "expiresAt": "2026-12-28T02:58:24.064056+03:00",
-      "source": {
-        "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/gazprom-dosrochno-vyvel-na-proektnuyu-moshchnost-kaliningradskoe-pkhg-20261224-1801/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-      },
-      "sources": [
-        {
-          "publisher": "Финам: компании",
-          "url": "https://www.finam.ru/publications/item/gazprom-dosrochno-vyvel-na-proektnuyu-moshchnost-kaliningradskoe-pkhg-20261224-1801/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-        }
-      ],
-      "sourceCount": 1,
-      "signalScore": 52.5
-    },
-    {
-      "ticker": "GAZP",
-      "hashtags": [
-        "#Газпром",
-        "#GAZP"
-      ],
-      "action": "BUY",
-      "strength": 64,
-      "sentimentScore": 0.36,
-      "impactEstimatePct": 1.4,
-      "impactConfidence": 71,
-      "entityConfidence": 90,
-      "impactModel": "rules-v1",
-      "eventType": "other",
-      "eventSeverity": 20,
-      "noveltyScore": 1.0,
-      "sourceQuality": 0.5,
-      "marketReaction": null,
-      "title": "Объем поставок «Газпрома» в России в 2026 году будет рекордным - более 390 млрд кубометров",
-      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
-      "publishedAt": "Thu, 24 Dec 2026 17:55:54 +0300",
-      "expiresAt": "2026-12-28T02:58:24.065416+03:00",
-      "source": {
-        "publisher": "Финам: компании",
-        "url": "https://www.finam.ru/publications/item/obem-postavok-gazproma-v-rossii-v-2026-godu-budet-rekordnym-bolee-390-mlrd-kubometrov-20261224-1755/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-      },
-      "sources": [
-        {
-          "publisher": "Финам: компании",
-          "url": "https://www.finam.ru/publications/item/obem-postavok-gazproma-v-rossii-v-2026-godu-budet-rekordnym-bolee-390-mlrd-kubometrov-20261224-1755/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
-        }
-      ],
-      "sourceCount": 1,
-      "signalScore": 52.5
-    }
-  ],
+  "urgent": [],
   "scalp": [
     {
       "ticker": "MTSS",
@@ -574,7 +283,7 @@
       "name": "Фикс Прайс",
       "cutoffDate": "2026-12-28",
       "dividendRub": 0.1,
-      "yieldPct": 16.89,
+      "yieldPct": 21.92,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -587,7 +296,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 3.0,
+      "yieldPct": 2.94,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -600,7 +309,7 @@
       "name": "ОзонФарм",
       "cutoffDate": "2026-12-29",
       "dividendRub": 0.51,
-      "yieldPct": 1.2,
+      "yieldPct": 1.21,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -613,7 +322,7 @@
       "name": "Европлан",
       "cutoffDate": "2027-01-08",
       "dividendRub": 87.0,
-      "yieldPct": 12.88,
+      "yieldPct": 12.51,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -628,7 +337,7 @@
       "dividendRub": 0.0448,
       "yieldPct": 0.54,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -639,7 +348,7 @@
       "name": "SVETСветофор Групп ап",
       "cutoffDate": "2027-01-08",
       "dividendRub": 0.0448,
-      "yieldPct": 0.32,
+      "yieldPct": 0.33,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -652,9 +361,9 @@
       "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.63,
+      "yieldPct": 5.77,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -665,9 +374,9 @@
       "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.62,
+      "yieldPct": 5.76,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -678,7 +387,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.01,
+      "yieldPct": 4.06,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -691,7 +400,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 23.18,
+      "yieldPct": 23.61,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -704,7 +413,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.51,
+      "yieldPct": 22.5,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -717,7 +426,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.51,
+      "yieldPct": 3.5,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -730,9 +439,9 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 2.99,
+      "yieldPct": 3.03,
       "currency": "RUB",
-      "status": "recommended",
+      "status": "announced",
       "source": {
         "publisher": "Snowball Income",
         "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
@@ -743,7 +452,7 @@
       "name": "Башинформсвязь(ПАО) ап",
       "cutoffDate": "2027-01-13",
       "dividendRub": 0.412,
-      "yieldPct": 3.95,
+      "yieldPct": 4.02,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -756,7 +465,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.11,
+      "yieldPct": 4.24,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -769,7 +478,7 @@
       "name": "Удмуртнфт",
       "cutoffDate": "2027-01-18",
       "dividendRub": 280.73,
-      "yieldPct": 1.56,
+      "yieldPct": 1.61,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -3011,59 +2720,11 @@
       "confidence": 70,
       "return1d": null,
       "hit1d": null
-    },
-    {
-      "id": "EUTR|SELL|мосбиржапроводитдискретныйаукционпоакциямевротранса",
-      "ticker": "EUTR",
-      "action": "SELL",
-      "eventType": "trading_halt",
-      "emittedAt": "Fri, 25 Dec 2026 09:16:29 +0300",
-      "priceAtEmit": 0.0,
-      "expectedImpactPct": -1.9,
-      "confidence": 76,
-      "return1d": null,
-      "hit1d": null
-    },
-    {
-      "id": "ROSN|BUY|rosnдивидендакционерыроснефтиодобрилидивиденды9м2026г944рубакцотсечка12января",
-      "ticker": "ROSN",
-      "action": "BUY",
-      "eventType": "dividend",
-      "emittedAt": "2026-12-25T19:14:05+00:00",
-      "priceAtEmit": 0.0,
-      "expectedImpactPct": 1.6,
-      "confidence": 72,
-      "return1d": null,
-      "hit1d": null
-    },
-    {
-      "id": "GAZP|BUY|газпромдосрочновывелнапроектнуюмощностькалининградскоепхг",
-      "ticker": "GAZP",
-      "action": "BUY",
-      "eventType": "other",
-      "emittedAt": "Thu, 24 Dec 2026 18:01:49 +0300",
-      "priceAtEmit": 0.0,
-      "expectedImpactPct": 1.4,
-      "confidence": 71,
-      "return1d": null,
-      "hit1d": null
-    },
-    {
-      "id": "GAZP|BUY|объемпоставокгазпромавроссиив2026годубудетрекорднымболее390млрдкубометров",
-      "ticker": "GAZP",
-      "action": "BUY",
-      "eventType": "other",
-      "emittedAt": "Thu, 24 Dec 2026 17:55:54 +0300",
-      "priceAtEmit": 0.0,
-      "expectedImpactPct": 1.4,
-      "confidence": 71,
-      "return1d": null,
-      "hit1d": null
     }
   ],
   "signalPerformance": {
     "n": 28,
-    "pending": 89,
+    "pending": 85,
     "hitRate": 0.357,
     "avgReturn": -0.43,
     "highConfidenceHitRate": 0.545,
@@ -3119,15 +2780,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 200,
-    "expired": 20,
-    "lowImpact": 155,
-    "unlinked": 21,
+    "fetched": 186,
+    "expired": 26,
+    "lowImpact": 143,
+    "unlinked": 17,
     "duplicatesMerged": 0,
-    "signals": 4,
+    "signals": 0,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 76,
+    "latencyMs": 48,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -3141,12 +2802,12 @@
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 2328 мс"
+      "detail": "10 инструментов · 4425 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 11885 мс"
+      "detail": "10 инструментов · 11345 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -3156,7 +2817,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "16 отсечек · 1581 мс"
+      "detail": "16 отсечек · 1137 мс"
     },
     {
       "source": "Московская биржа",
@@ -3174,14 +2835,14 @@
       "detail": "40 сообщений"
     },
     {
-      "source": "Интерфакс",
-      "status": "ok",
-      "detail": "25 сообщений"
-    },
-    {
       "source": "Финам: компании",
       "status": "ok",
       "detail": "40 сообщений"
+    },
+    {
+      "source": "Интерфакс",
+      "status": "ok",
+      "detail": "25 сообщений"
     },
     {
       "source": "Банк России",
@@ -3191,7 +2852,7 @@
     {
       "source": "Коммерсантъ",
       "status": "ok",
-      "detail": "15 сообщений"
+      "detail": "1 сообщений"
     },
     {
       "source": "MarketTwits",
@@ -3204,14 +2865,14 @@
       "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
-      "source": "Роснефть",
-      "status": "error",
-      "detail": "Не удалось загрузить https://www.rosneft.ru/press/releases/rss/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: "
-    },
-    {
       "source": "РБК",
       "status": "ok",
       "detail": "30 сообщений"
+    },
+    {
+      "source": "Роснефть",
+      "status": "error",
+      "detail": "Не удалось загрузить https://www.rosneft.ru/press/releases/rss/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: "
     },
     {
       "source": "Газпром",
