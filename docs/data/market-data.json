@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:33:04+03:00",
+  "generatedAt": "2026-12-29T04:51:50+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -278,19 +278,6 @@
   ],
   "highCouponIssues": [],
   "dividendCalendar": [
-    {
-      "secid": "FIXR",
-      "name": "Фикс Прайс",
-      "cutoffDate": "2026-12-28",
-      "dividendRub": 0.1,
-      "yieldPct": 21.92,
-      "currency": "RUB",
-      "status": "announced",
-      "source": {
-        "publisher": "Snowball Income",
-        "url": "https://snowball-income.com/calendars/dividend-calendar/mcx"
-      }
-    },
     {
       "secid": "GEMA",
       "name": "ММЦБ",
@@ -2781,14 +2768,14 @@
   },
   "pipelineMetrics": {
     "fetched": 186,
-    "expired": 26,
-    "lowImpact": 143,
-    "unlinked": 17,
+    "expired": 22,
+    "lowImpact": 146,
+    "unlinked": 18,
     "duplicatesMerged": 0,
     "signals": 0,
     "dedupRate": 0.0,
     "impactAccuracy": null,
-    "latencyMs": 48,
+    "latencyMs": 31,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2797,17 +2784,17 @@
     {
       "source": "MOEX: облигации",
       "status": "stale",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQCB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQOB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
     },
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 4425 мс"
+      "detail": "10 инструментов · 2205 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 11345 мс"
+      "detail": "10 инструментов · 14648 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2817,7 +2804,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "16 отсечек · 1137 мс"
+      "detail": "15 отсечек · 1444 мс"
     },
     {
       "source": "Московская биржа",
@@ -2828,11 +2815,6 @@
       "source": "Investing.com",
       "status": "ok",
       "detail": "10 сообщений"
-    },
-    {
-      "source": "Ведомости",
-      "status": "ok",
-      "detail": "40 сообщений"
     },
     {
       "source": "Финам: компании",
@@ -2848,6 +2830,11 @@
       "source": "Банк России",
       "status": "ok",
       "detail": "20 сообщений"
+    },
+    {
+      "source": "Ведомости",
+      "status": "ok",
+      "detail": "40 сообщений"
     },
     {
       "source": "Коммерсантъ",
