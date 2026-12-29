@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:51:50+03:00",
+  "generatedAt": "2026-12-29T17:58:59+03:00",
   "methodologyVersion": "1.2.0",
   "market": "Московская биржа",
   "marketTape": {
@@ -69,7 +69,27 @@
     "note": "Пока это сессионная конъюнктура, а не смена долгосрочной перспективы. Горизонт 12 месяцев смотрите в блоке лучших идей, не в дневном проценте IMOEX."
   },
   "marketPulse": {
-    "catalyst": null,
+    "catalyst": {
+      "ticker": "MTSS",
+      "name": "МТС",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "Акционеры МТС утвердили дивиденды за девять месяцев",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.7,
+      "marketReactionPct": 0.12,
+      "gapPct": 1.58,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 78,
+      "sourceQuality": 0.58,
+      "official": false,
+      "strength": 4.7,
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/investments/news/2026/12/29/1424918-mts-dividendi"
+      }
+    },
     "mover": {
       "ticker": "X5",
       "name": "X5",
@@ -86,7 +106,18 @@
     }
   },
   "sinceLastUpdate": {
-    "newSignals": [],
+    "newSignals": [
+      {
+        "ticker": "MTSS",
+        "title": "Акционеры МТС утвердили дивиденды за девять месяцев",
+        "action": "BUY"
+      },
+      {
+        "ticker": "GAZP",
+        "title": "Минфин не ждет выплаты дивидендов от «Газпрома» по итогам 2026 года",
+        "action": "BUY"
+      }
+    ],
     "confidenceChanges": [],
     "flips": [],
     "enteredTop10": [],
@@ -106,9 +137,68 @@
         "SBER"
       ],
       "note": "Крепкий доллар обычно давит на банки и помогает экспортёрам, слабый — наоборот."
+    },
+    {
+      "title": "Акционеры МТС утвердили дивиденды за девять месяцев",
+      "positive": [
+        "MTSS"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
+    },
+    {
+      "title": "Минфин не ждет выплаты дивидендов от «Газпрома» по итогам 2026 года",
+      "positive": [
+        "GAZP"
+      ],
+      "negative": [],
+      "note": "Цепочка: новость → эмитент → сектор."
     }
   ],
-  "catalysts": [],
+  "catalysts": [
+    {
+      "ticker": "MTSS",
+      "name": "МТС",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "Акционеры МТС утвердили дивиденды за девять месяцев",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.7,
+      "marketReactionPct": 0.12,
+      "gapPct": 1.58,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 78,
+      "sourceQuality": 0.58,
+      "official": false,
+      "strength": 4.7,
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/investments/news/2026/12/29/1424918-mts-dividendi"
+      }
+    },
+    {
+      "ticker": "GAZP",
+      "name": "Газпром",
+      "action": "BUY",
+      "eventType": "dividend",
+      "title": "Минфин не ждет выплаты дивидендов от «Газпрома» по итогам 2026 года",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "expectedImpactPct": 1.6,
+      "marketReactionPct": 0.0,
+      "gapPct": 1.6,
+      "reaction": "confirmed",
+      "horizon": "1–5 дней",
+      "confidence": 77,
+      "sourceQuality": 0.58,
+      "official": false,
+      "strength": 4.5,
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/minfin-ne-zhdet-vyplaty-dividendov-ot-gazproma-po-itogam-2026-goda-20261229-1716/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      }
+    }
+  ],
   "anomalies": [
     {
       "ticker": "X5",
@@ -196,7 +286,7 @@
           "dayChange": 0.12
         }
       ],
-      "why": "Движение внутри сектора без единого заголовка в срочной ленте."
+      "why": "MTSS: Акционеры МТС утвердили дивиденды за девять месяцев"
     },
     {
       "id": "bank",
@@ -227,7 +317,90 @@
       "why": "Движение внутри сектора без единого заголовка в срочной ленте."
     }
   ],
-  "urgent": [],
+  "urgent": [
+    {
+      "ticker": "MTSS",
+      "hashtags": [
+        "#МТС",
+        "#MTSS"
+      ],
+      "action": "BUY",
+      "strength": 66,
+      "sentimentScore": 0.4,
+      "impactEstimatePct": 1.7,
+      "impactConfidence": 78,
+      "entityConfidence": 95,
+      "impactModel": "rules-v1",
+      "eventType": "dividend",
+      "eventSeverity": 30,
+      "noveltyScore": 0.78,
+      "sourceQuality": 0.58,
+      "marketReaction": {
+        "dayChangePct": 0.12,
+        "confirmed": false,
+        "divergence": false
+      },
+      "title": "Акционеры МТС утвердили дивиденды за девять месяцев",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Tue, 29 Dec 2026 16:39:56 +0300",
+      "expiresAt": "2026-12-31T17:58:41.880546+03:00",
+      "source": {
+        "publisher": "Ведомости",
+        "url": "https://www.vedomosti.ru/investments/news/2026/12/29/1424918-mts-dividendi"
+      },
+      "sources": [
+        {
+          "publisher": "Ведомости",
+          "url": "https://www.vedomosti.ru/investments/news/2026/12/29/1424918-mts-dividendi"
+        },
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/aktsionery-mts-utverdili-dividendy-za-9-mesyatsev-v-razmere-7-rubley-na-aktsiyu-20261229-1609/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        }
+      ],
+      "sourceCount": 2,
+      "signalScore": 61.6
+    },
+    {
+      "ticker": "GAZP",
+      "hashtags": [
+        "#Газпром",
+        "#GAZP"
+      ],
+      "action": "BUY",
+      "strength": 66,
+      "sentimentScore": 0.4,
+      "impactEstimatePct": 1.6,
+      "impactConfidence": 77,
+      "entityConfidence": 90,
+      "impactModel": "rules-v1",
+      "eventType": "dividend",
+      "eventSeverity": 30,
+      "noveltyScore": 0.78,
+      "sourceQuality": 0.58,
+      "marketReaction": null,
+      "title": "Минфин не ждет выплаты дивидендов от «Газпрома» по итогам 2026 года",
+      "summary": "Позитивный катализатор: дождитесь подтверждения рынком и проверьте первоисточник.",
+      "publishedAt": "Tue, 29 Dec 2026 17:12:02 +0300",
+      "expiresAt": "2026-12-31T17:58:41.892678+03:00",
+      "source": {
+        "publisher": "Финам: компании",
+        "url": "https://www.finam.ru/publications/item/minfin-ne-zhdet-vyplaty-dividendov-ot-gazproma-po-itogam-2026-goda-20261229-1716/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+      },
+      "sources": [
+        {
+          "publisher": "Финам: компании",
+          "url": "https://www.finam.ru/publications/item/minfin-ne-zhdet-vyplaty-dividendov-ot-gazproma-po-itogam-2026-goda-20261229-1716/?utm_source=rss&utm_medium=new_compaigns&news_to_finamb=new_compaigns"
+        },
+        {
+          "publisher": "MarketTwits",
+          "url": "https://t.me/markettwits/398737"
+        }
+      ],
+      "sourceCount": 2,
+      "signalScore": 60.45
+    }
+  ],
   "scalp": [
     {
       "ticker": "MTSS",
@@ -283,7 +456,7 @@
       "name": "ММЦБ",
       "cutoffDate": "2026-12-29",
       "dividendRub": 2.33,
-      "yieldPct": 2.94,
+      "yieldPct": 3.19,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -296,7 +469,7 @@
       "name": "ОзонФарм",
       "cutoffDate": "2026-12-29",
       "dividendRub": 0.51,
-      "yieldPct": 1.21,
+      "yieldPct": 1.23,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -309,7 +482,7 @@
       "name": "Европлан",
       "cutoffDate": "2027-01-08",
       "dividendRub": 87.0,
-      "yieldPct": 12.51,
+      "yieldPct": 12.58,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -322,7 +495,7 @@
       "name": "Светофор Групп",
       "cutoffDate": "2027-01-08",
       "dividendRub": 0.0448,
-      "yieldPct": 0.54,
+      "yieldPct": 0.55,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -344,11 +517,11 @@
       }
     },
     {
-      "secid": "TATNP",
-      "name": "Татнефть ап 3 вып.",
+      "secid": "TATN",
+      "name": "Татнефть",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.77,
+      "yieldPct": 5.75,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -357,11 +530,11 @@
       }
     },
     {
-      "secid": "TATN",
-      "name": "Татнефть",
+      "secid": "TATNP",
+      "name": "Татнефть ап 3 вып.",
       "cutoffDate": "2027-01-10",
       "dividendRub": 31.44,
-      "yieldPct": 5.76,
+      "yieldPct": 5.75,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -374,7 +547,7 @@
       "name": "Диасофт",
       "cutoffDate": "2027-01-10",
       "dividendRub": 48.0,
-      "yieldPct": 4.06,
+      "yieldPct": 4.1,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -387,7 +560,7 @@
       "name": "NOMPНовошип ап",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 23.61,
+      "yieldPct": 23.68,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -400,7 +573,7 @@
       "name": "Новошип",
       "cutoffDate": "2027-01-11",
       "dividendRub": 36.0,
-      "yieldPct": 22.5,
+      "yieldPct": 22.4,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -413,7 +586,7 @@
       "name": "Озон",
       "cutoffDate": "2027-01-12",
       "dividendRub": 120.0,
-      "yieldPct": 3.5,
+      "yieldPct": 3.49,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -426,7 +599,7 @@
       "name": "НК Роснефть",
       "cutoffDate": "2027-01-12",
       "dividendRub": 9.44,
-      "yieldPct": 3.03,
+      "yieldPct": 3.02,
       "currency": "RUB",
       "status": "announced",
       "source": {
@@ -439,7 +612,7 @@
       "name": "Башинформсвязь(ПАО) ап",
       "cutoffDate": "2027-01-13",
       "dividendRub": 0.412,
-      "yieldPct": 4.02,
+      "yieldPct": 4.03,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -452,7 +625,7 @@
       "name": "Мобильные ТелеСистемы",
       "cutoffDate": "2027-01-18",
       "dividendRub": 7.0,
-      "yieldPct": 4.24,
+      "yieldPct": 4.22,
       "currency": "RUB",
       "status": "recommended",
       "source": {
@@ -616,12 +789,12 @@
       "name": "МТС",
       "price": 166.35,
       "dayChange": 0.12,
-      "targetPrice": 168.66,
+      "targetPrice": 171.41,
       "dividend12m": 35.0,
-      "priceReturn": 1.4,
+      "priceReturn": 3.0,
       "dividendYield": 21.0,
-      "expectedReturn": 22.4,
-      "confidence": 79,
+      "expectedReturn": 24.1,
+      "confidence": 81,
       "financialTrend": 55,
       "return3m": -8.9,
       "return12m": -22.1,
@@ -629,7 +802,7 @@
       "targetDrivers": {
         "impulse": -2.7,
         "fundamental": 1.4,
-        "news": 0.0,
+        "news": 1.7,
         "macro": 2.7
       },
       "sector": "telecom",
@@ -643,7 +816,7 @@
           "url": "https://iss.moex.com/iss/reference/"
         }
       ],
-      "stance": "WATCH"
+      "stance": "BUY"
     },
     {
       "secid": "CNRU",
@@ -2707,11 +2880,35 @@
       "confidence": 70,
       "return1d": null,
       "hit1d": null
+    },
+    {
+      "id": "MTSS|BUY|акционерымтсутвердилидивидендызадевятьмесяцев",
+      "ticker": "MTSS",
+      "action": "BUY",
+      "eventType": "dividend",
+      "emittedAt": "Tue, 29 Dec 2026 16:39:56 +0300",
+      "priceAtEmit": 166.35,
+      "expectedImpactPct": 1.7,
+      "confidence": 78,
+      "return1d": null,
+      "hit1d": null
+    },
+    {
+      "id": "GAZP|BUY|минфиннеждетвыплатыдивидендовотгазпромапоитогам2026года",
+      "ticker": "GAZP",
+      "action": "BUY",
+      "eventType": "dividend",
+      "emittedAt": "Tue, 29 Dec 2026 17:12:02 +0300",
+      "priceAtEmit": 0.0,
+      "expectedImpactPct": 1.6,
+      "confidence": 77,
+      "return1d": null,
+      "hit1d": null
     }
   ],
   "signalPerformance": {
     "n": 28,
-    "pending": 85,
+    "pending": 87,
     "hitRate": 0.357,
     "avgReturn": -0.43,
     "highConfidenceHitRate": 0.545,
@@ -2767,15 +2964,15 @@
     ]
   },
   "pipelineMetrics": {
-    "fetched": 186,
-    "expired": 22,
-    "lowImpact": 146,
-    "unlinked": 18,
-    "duplicatesMerged": 0,
-    "signals": 0,
-    "dedupRate": 0.0,
+    "fetched": 157,
+    "expired": 19,
+    "lowImpact": 121,
+    "unlinked": 13,
+    "duplicatesMerged": 2,
+    "signals": 2,
+    "dedupRate": 0.5,
     "impactAccuracy": null,
-    "latencyMs": 31,
+    "latencyMs": 42,
     "entityLinkPrecision": 1.0,
     "entityLinkRecall": 1.0,
     "entityEvalSamples": 50
@@ -2784,17 +2981,17 @@
     {
       "source": "MOEX: облигации",
       "status": "stale",
-      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQOB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
+      "detail": "Не удалось загрузить https://iss.moex.com/iss/engines/stock/markets/bonds/boards/TQCB/securities.json?iss.meta=off&iss.only=securities%2Cmar; сохранен прошлый снимок"
     },
     {
       "source": "MOEX: фонды",
       "status": "ok",
-      "detail": "10 инструментов · 2205 мс"
+      "detail": "10 инструментов · 1955 мс"
     },
     {
       "source": "MOEX: акции",
       "status": "ok",
-      "detail": "10 инструментов · 14648 мс"
+      "detail": "10 инструментов · 9405 мс"
     },
     {
       "source": "MOEX: IMOEX",
@@ -2804,7 +3001,7 @@
     {
       "source": "Snowball: дивиденды",
       "status": "ok",
-      "detail": "15 отсечек · 1444 мс"
+      "detail": "15 отсечек · 1708 мс"
     },
     {
       "source": "Московская биржа",
@@ -2817,7 +3014,17 @@
       "detail": "10 сообщений"
     },
     {
-      "source": "Финам: компании",
+      "source": "Банк России",
+      "status": "ok",
+      "detail": "21 сообщений"
+    },
+    {
+      "source": "Коммерсантъ",
+      "status": "ok",
+      "detail": "1 сообщений"
+    },
+    {
+      "source": "Ведомости",
       "status": "ok",
       "detail": "40 сообщений"
     },
@@ -2827,19 +3034,9 @@
       "detail": "25 сообщений"
     },
     {
-      "source": "Банк России",
-      "status": "ok",
-      "detail": "20 сообщений"
-    },
-    {
-      "source": "Ведомости",
+      "source": "Финам: компании",
       "status": "ok",
       "detail": "40 сообщений"
-    },
-    {
-      "source": "Коммерсантъ",
-      "status": "ok",
-      "detail": "1 сообщений"
     },
     {
       "source": "MarketTwits",
@@ -2852,11 +3049,6 @@
       "detail": "Не удалось загрузить https://bonds.finam.ru/news/today/rss.asp: HTTP Error 403: Forbidden"
     },
     {
-      "source": "РБК",
-      "status": "ok",
-      "detail": "30 сообщений"
-    },
-    {
       "source": "Роснефть",
       "status": "error",
       "detail": "Не удалось загрузить https://www.rosneft.ru/press/releases/rss/: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: "
@@ -2865,6 +3057,11 @@
       "source": "Газпром",
       "status": "error",
       "detail": "Не удалось загрузить https://www.gazprom.ru/rss/: <urlopen error timed out>"
+    },
+    {
+      "source": "РБК",
+      "status": "error",
+      "detail": "Не удалось загрузить https://rssexport.rbc.ru/rbcnews/news/30/full.rss: The read operation timed out"
     }
   ],
   "disclaimer": "Информация не является индивидуальной инвестиционной рекомендацией. Прогнозы и дивиденды не гарантированы."
